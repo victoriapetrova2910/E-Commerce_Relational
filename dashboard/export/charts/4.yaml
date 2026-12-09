@@ -1,0 +1,83 @@
+slice_name: "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  matrixify_enable: false
+  adhoc_filters: []
+  row_limit: 1000
+  color_scheme: supersetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  rich_tooltip: true
+  y_axis_format: SMART_NUMBER
+  x_axis_time_format: smart_date
+  x_axis_title_margin: 28
+  y_axis_title_margin: 38
+  y_axis_title_position: Left
+  minorSplitLine: false
+  truncateYAxis: false
+  truncateXAxis: true
+  logAxis: false
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  zoomable: false
+  extra_form_data: {}
+  time_range: No filter
+  time_grain_sqla: P1D
+  echart_options: '{}'
+  annotation_layers: []
+  dashboards:
+  - 1
+  metric:
+    expressionType: SQL
+    sqlExpression: SUM(purchase_amount)/NULLIF(SUM(purchases),0)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A"
+    optionName: metric_2f90bdad2b2f
+  header_font_size: 0.65
+  subtitle_font_size: 0.15
+  subheader: ''
+  show_metric_name: false
+  time_format: smart_date
+  conditional_formatting: []
+  datasource: 7__table
+  viz_type: big_number_total
+  slice_id: 4
+query_context: "{\"datasource\": {\"id\": 7, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [{\"col\": \"period\", \"op\": \"IN\", \"val\": [\"\
+  \u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434\"]}], \"extras\":\
+  \ {\"time_grain_sqla\": \"P1D\", \"having\": \"\", \"where\": \"\"}, \"columns\"\
+  : [], \"metrics\": [{\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(purchase_amount)/NULLIF(SUM(purchases),0)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A\", \"optionName\"\
+  : \"metric_2f90bdad2b2f\"}], \"row_limit\": 1000, \"orderby\": [[{\"expressionType\"\
+  : \"SQL\", \"sqlExpression\": \"SUM(purchase_amount)/NULLIF(SUM(purchases),0)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A\", \"optionName\"\
+  : \"metric_2f90bdad2b2f\"}, false]], \"annotation_layers\": [], \"series_columns\"\
+  : [], \"series_limit\": 0, \"post_processing\": []}], \"form_data\": {\"matrixify_enable\"\
+  : false, \"adhoc_filters\": [], \"row_limit\": 1000, \"color_scheme\": \"supersetColors\"\
+  , \"show_legend\": true, \"legendType\": \"scroll\", \"legendOrientation\": \"bottom\"\
+  , \"rich_tooltip\": true, \"y_axis_format\": \"SMART_NUMBER\", \"x_axis_time_format\"\
+  : \"smart_date\", \"x_axis_title_margin\": 28, \"y_axis_title_margin\": 38, \"y_axis_title_position\"\
+  : \"Left\", \"minorSplitLine\": false, \"truncateYAxis\": false, \"truncateXAxis\"\
+  : true, \"logAxis\": false, \"xAxisLabelRotation\": 0, \"xAxisLabelInterval\": \"\
+  auto\", \"zoomable\": false, \"extra_form_data\": {}, \"time_range\": \"No filter\"\
+  , \"time_grain_sqla\": \"P1D\", \"echart_options\": \"{}\", \"annotation_layers\"\
+  : [], \"dashboards\": [1], \"metric\": {\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"SUM(purchase_amount)/NULLIF(SUM(purchases),0)\", \"column\": null, \"aggregate\"\
+  : null, \"hasCustomLabel\": true, \"label\": \"\u0421\u0440\u0435\u0434\u043D\u0438\
+  \u0439 \u0447\u0435\u043A\", \"optionName\": \"metric_2f90bdad2b2f\"}, \"header_font_size\"\
+  : 0.65, \"subtitle_font_size\": 0.15, \"subheader\": \"\", \"show_metric_name\"\
+  : false, \"time_format\": \"smart_date\", \"conditional_formatting\": [], \"datasource\"\
+  : \"7__table\", \"viz_type\": \"big_number_total\", \"slice_id\": 4}, \"result_format\"\
+  : \"json\", \"result_type\": \"full\"}"
+cache_timeout: 3600
+uuid: 851b7df6-0acc-419a-b0fa-c25592fff5dd
+version: 1.0.0
+dataset_uuid: 9b759c90-db01-40f1-874d-4d8dfc2a5fb0

@@ -1,0 +1,129 @@
+slice_name: "\u0422\u043E\u043F-20 \u0442\u043E\u0432\u0430\u0440\u043E\u0432 \u043F\
+  \u043E \u0441\u0443\u043C\u043C\u0435 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  matrixify_enable: false
+  adhoc_filters: []
+  row_limit: 20
+  color_scheme: supersetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  rich_tooltip: true
+  y_axis_format: SMART_NUMBER
+  x_axis_time_format: smart_date
+  x_axis_title_margin: 28
+  y_axis_title_margin: 38
+  y_axis_title_position: Left
+  minorSplitLine: false
+  truncateYAxis: false
+  truncateXAxis: true
+  logAxis: false
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  zoomable: false
+  extra_form_data: {}
+  time_range: No filter
+  time_grain_sqla: P1D
+  echart_options: '{}'
+  annotation_layers: []
+  dashboards:
+  - 1
+  query_mode: aggregate
+  groupby:
+  - product_name
+  - category
+  - brand
+  metrics:
+  - expressionType: SQL
+    sqlExpression: SUM(purchase_amount)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+    optionName: metric_3cdeff5bb283
+  - expressionType: SQL
+    sqlExpression: SUM(units)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u0415\u0434\u0438\u043D\u0438\u0446 \u0442\u043E\u0432\u0430\u0440\u0430"
+    optionName: metric_0476eab5a965
+  all_columns: []
+  percent_metrics: []
+  order_by_cols: []
+  order_desc: true
+  server_pagination: false
+  page_length: 10
+  include_search: true
+  table_timestamp_format: smart_date
+  number_format: SMART_NUMBER
+  show_cell_bars: true
+  timeseries_limit_metric:
+    expressionType: SQL
+    sqlExpression: SUM(purchase_amount)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+    optionName: metric_3cdeff5bb283
+  column_config:
+    "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A":
+      d3NumberFormat: SMART_NUMBER
+    "\u0415\u0434\u0438\u043D\u0438\u0446 \u0442\u043E\u0432\u0430\u0440\u0430":
+      d3NumberFormat: SMART_NUMBER
+  datasource: 19__table
+  viz_type: table
+  slice_id: 34
+query_context: "{\"datasource\": {\"id\": 19, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [{\"col\": \"period\", \"op\": \"IN\", \"val\": [\"\
+  \u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434\"]}], \"extras\":\
+  \ {\"time_grain_sqla\": \"P1D\", \"having\": \"\", \"where\": \"\"}, \"columns\"\
+  : [\"product_name\", \"category\", \"brand\"], \"metrics\": [{\"expressionType\"\
+  : \"SQL\", \"sqlExpression\": \"SUM(purchase_amount)\", \"column\": null, \"aggregate\"\
+  : null, \"hasCustomLabel\": true, \"label\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\
+  \u043E\u043A\u0443\u043F\u043E\u043A\", \"optionName\": \"metric_3cdeff5bb283\"\
+  }, {\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(units)\", \"column\":\
+  \ null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\u0415\u0434\
+  \u0438\u043D\u0438\u0446 \u0442\u043E\u0432\u0430\u0440\u0430\", \"optionName\"\
+  : \"metric_0476eab5a965\"}], \"row_limit\": 20, \"orderby\": [[{\"expressionType\"\
+  : \"SQL\", \"sqlExpression\": \"SUM(purchase_amount)\", \"column\": null, \"aggregate\"\
+  : null, \"hasCustomLabel\": true, \"label\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\
+  \u043E\u043A\u0443\u043F\u043E\u043A\", \"optionName\": \"metric_3cdeff5bb283\"\
+  }, false]], \"annotation_layers\": [], \"series_columns\": [\"product_name\", \"\
+  category\", \"brand\"], \"series_limit\": 0, \"post_processing\": []}], \"form_data\"\
+  : {\"matrixify_enable\": false, \"adhoc_filters\": [], \"row_limit\": 20, \"color_scheme\"\
+  : \"supersetColors\", \"show_legend\": true, \"legendType\": \"scroll\", \"legendOrientation\"\
+  : \"bottom\", \"rich_tooltip\": true, \"y_axis_format\": \"SMART_NUMBER\", \"x_axis_time_format\"\
+  : \"smart_date\", \"x_axis_title_margin\": 28, \"y_axis_title_margin\": 38, \"y_axis_title_position\"\
+  : \"Left\", \"minorSplitLine\": false, \"truncateYAxis\": false, \"truncateXAxis\"\
+  : true, \"logAxis\": false, \"xAxisLabelRotation\": 0, \"xAxisLabelInterval\": \"\
+  auto\", \"zoomable\": false, \"extra_form_data\": {}, \"time_range\": \"No filter\"\
+  , \"time_grain_sqla\": \"P1D\", \"echart_options\": \"{}\", \"annotation_layers\"\
+  : [], \"dashboards\": [1], \"query_mode\": \"aggregate\", \"groupby\": [\"product_name\"\
+  , \"category\", \"brand\"], \"metrics\": [{\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"SUM(purchase_amount)\", \"column\": null, \"aggregate\": null, \"hasCustomLabel\"\
+  : true, \"label\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\
+  \u043E\u043A\", \"optionName\": \"metric_3cdeff5bb283\"}, {\"expressionType\": \"\
+  SQL\", \"sqlExpression\": \"SUM(units)\", \"column\": null, \"aggregate\": null,\
+  \ \"hasCustomLabel\": true, \"label\": \"\u0415\u0434\u0438\u043D\u0438\u0446 \u0442\
+  \u043E\u0432\u0430\u0440\u0430\", \"optionName\": \"metric_0476eab5a965\"}], \"\
+  all_columns\": [], \"percent_metrics\": [], \"order_by_cols\": [], \"order_desc\"\
+  : true, \"server_pagination\": false, \"page_length\": 10, \"include_search\": true,\
+  \ \"table_timestamp_format\": \"smart_date\", \"number_format\": \"SMART_NUMBER\"\
+  , \"show_cell_bars\": true, \"timeseries_limit_metric\": {\"expressionType\": \"\
+  SQL\", \"sqlExpression\": \"SUM(purchase_amount)\", \"column\": null, \"aggregate\"\
+  : null, \"hasCustomLabel\": true, \"label\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\
+  \u043E\u043A\u0443\u043F\u043E\u043A\", \"optionName\": \"metric_3cdeff5bb283\"\
+  }, \"column_config\": {\"\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\
+  \u043F\u043E\u043A\": {\"d3NumberFormat\": \"SMART_NUMBER\"}, \"\u0415\u0434\u0438\
+  \u043D\u0438\u0446 \u0442\u043E\u0432\u0430\u0440\u0430\": {\"d3NumberFormat\":\
+  \ \"SMART_NUMBER\"}}, \"datasource\": \"19__table\", \"viz_type\": \"table\", \"\
+  slice_id\": 34}, \"result_format\": \"json\", \"result_type\": \"full\"}"
+cache_timeout: 3600
+uuid: 85c1005d-ce6d-4443-8b0d-fc7fec7a00f8
+version: 1.0.0
+dataset_uuid: fd9c0d1d-aadd-4d58-ae21-1844deca05f2

@@ -1,0 +1,3444 @@
+dashboard_title: "\u041F\u043E\u0432\u0435\u0434\u0435\u043D\u0438\u0435 \u043F\u043E\
+  \u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0435\u0439 \u044D\u043B\u0435\u043A\u0442\
+  \u0440\u043E\u043D\u043D\u043E\u0439 \u043A\u043E\u043C\u043C\u0435\u0440\u0446\u0438\
+  \u0438"
+description: null
+css: '
+
+  .superset-legacy-chart-big-number .header-line { color: #28C795 !important; }
+
+  .dashboard-component-chart-holder { border-radius: 12px; }
+
+  .dashboard-markdown { color: #B7BDC8; line-height: 1.55; }
+
+  .dashboard-markdown strong { color: #DDE1EC; }
+
+
+  /* all-dashboard-tables-palette:start */
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) tbody td:nth-child(2)
+  .cell-bar { background-color: #515EB8 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) thead th:nth-child(2)
+  { color: #515EB8 !important; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) tbody td:nth-child(3)
+  .cell-bar { background-color: #28C795 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) thead th:nth-child(3)
+  { color: #28C795 !important; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) tbody td:nth-child(4)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) thead th:nth-child(4)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) tbody td:nth-child(5)
+  .cell-bar { background-color: #28C795 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) thead th:nth-child(5)
+  { color: #28C795 !important; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) tbody td:nth-child(6)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) thead th:nth-child(6)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) tbody td { color:
+  #E7EAF2 !important; }
+
+  :is(.dashboard-chart-id-44, #chart-id-44, #slice-container-44) thead th { background-color:
+  #1B1D29 !important; padding-top: 12px; padding-bottom: 12px; }
+
+  :is(.dashboard-chart-id-45, #chart-id-45, #slice-container-45) tbody td:nth-child(2)
+  .cell-bar { background-color: #515EB8 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-45, #chart-id-45, #slice-container-45) thead th:nth-child(2)
+  { color: #515EB8 !important; }
+
+  :is(.dashboard-chart-id-45, #chart-id-45, #slice-container-45) tbody td:nth-child(3)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-45, #chart-id-45, #slice-container-45) thead th:nth-child(3)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-45, #chart-id-45, #slice-container-45) tbody td:nth-child(4)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-45, #chart-id-45, #slice-container-45) thead th:nth-child(4)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-45, #chart-id-45, #slice-container-45) tbody td { color:
+  #E7EAF2 !important; }
+
+  :is(.dashboard-chart-id-45, #chart-id-45, #slice-container-45) thead th { background-color:
+  #1B1D29 !important; padding-top: 12px; padding-bottom: 12px; }
+
+  :is(.dashboard-chart-id-34, #chart-id-34, #slice-container-34) tbody td:nth-child(4)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-34, #chart-id-34, #slice-container-34) thead th:nth-child(4)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-34, #chart-id-34, #slice-container-34) tbody td:nth-child(5)
+  .cell-bar { background-color: #515EB8 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-34, #chart-id-34, #slice-container-34) thead th:nth-child(5)
+  { color: #515EB8 !important; }
+
+  :is(.dashboard-chart-id-34, #chart-id-34, #slice-container-34) tbody td { color:
+  #E7EAF2 !important; }
+
+  :is(.dashboard-chart-id-34, #chart-id-34, #slice-container-34) thead th { background-color:
+  #1B1D29 !important; padding-top: 12px; padding-bottom: 12px; }
+
+  :is(.dashboard-chart-id-14, #chart-id-14, #slice-container-14) tbody td:nth-child(2)
+  .cell-bar { background-color: #515EB8 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-14, #chart-id-14, #slice-container-14) thead th:nth-child(2)
+  { color: #515EB8 !important; }
+
+  :is(.dashboard-chart-id-14, #chart-id-14, #slice-container-14) tbody td:nth-child(3)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-14, #chart-id-14, #slice-container-14) thead th:nth-child(3)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-14, #chart-id-14, #slice-container-14) tbody td:nth-child(4)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-14, #chart-id-14, #slice-container-14) thead th:nth-child(4)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-14, #chart-id-14, #slice-container-14) tbody td { color:
+  #E7EAF2 !important; }
+
+  :is(.dashboard-chart-id-14, #chart-id-14, #slice-container-14) thead th { background-color:
+  #1B1D29 !important; padding-top: 12px; padding-bottom: 12px; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) tbody td:nth-child(2)
+  .cell-bar { background-color: #515EB8 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) thead th:nth-child(2)
+  { color: #515EB8 !important; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) tbody td:nth-child(3)
+  .cell-bar { background-color: #515EB8 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) thead th:nth-child(3)
+  { color: #515EB8 !important; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) tbody td:nth-child(4)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) thead th:nth-child(4)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) tbody td:nth-child(5)
+  .cell-bar { background-color: #28C795 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) thead th:nth-child(5)
+  { color: #28C795 !important; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) tbody td { color:
+  #E7EAF2 !important; }
+
+  :is(.dashboard-chart-id-24, #chart-id-24, #slice-container-24) thead th { background-color:
+  #1B1D29 !important; padding-top: 12px; padding-bottom: 12px; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) tbody td:nth-child(2)
+  .cell-bar { background-color: #515EB8 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) thead th:nth-child(2)
+  { color: #515EB8 !important; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) tbody td:nth-child(3)
+  .cell-bar { background-color: #515EB8 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) thead th:nth-child(3)
+  { color: #515EB8 !important; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) tbody td:nth-child(4)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) thead th:nth-child(4)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) tbody td:nth-child(5)
+  .cell-bar { background-color: #C263B2 !important; opacity: .30; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) thead th:nth-child(5)
+  { color: #C263B2 !important; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) tbody td { color:
+  #E7EAF2 !important; }
+
+  :is(.dashboard-chart-id-43, #chart-id-43, #slice-container-43) thead th { background-color:
+  #1B1D29 !important; padding-top: 12px; padding-bottom: 12px; }
+
+  /* all-dashboard-tables-palette:end */
+
+
+  /* aligned-dashboard-kpis:start */
+
+  :is(.dashboard-chart-id-1, .dashboard-chart-id-2, .dashboard-chart-id-3, .dashboard-chart-id-4,
+  .dashboard-chart-id-15, .dashboard-chart-id-16, .dashboard-chart-id-17, .dashboard-chart-id-18,
+  .dashboard-chart-id-25, .dashboard-chart-id-26, .dashboard-chart-id-27, .dashboard-chart-id-28,
+  .dashboard-chart-id-35, .dashboard-chart-id-36, .dashboard-chart-id-37, .dashboard-chart-id-38,
+  .dashboard-chart-id-46) [data-test="slice-header"] { height: 66px !important; min-height:
+  66px !important; max-height: 66px !important; flex-shrink: 0; align-items: flex-start;
+  }
+
+  :is(.dashboard-chart-id-1, .dashboard-chart-id-2, .dashboard-chart-id-3, .dashboard-chart-id-4,
+  .dashboard-chart-id-15, .dashboard-chart-id-16, .dashboard-chart-id-17, .dashboard-chart-id-18,
+  .dashboard-chart-id-25, .dashboard-chart-id-26, .dashboard-chart-id-27, .dashboard-chart-id-28,
+  .dashboard-chart-id-35, .dashboard-chart-id-36, .dashboard-chart-id-37, .dashboard-chart-id-38,
+  .dashboard-chart-id-46) .header-title { font-size: 16px !important; line-height:
+  22px !important; -webkit-line-clamp: 3 !important; }
+
+  :is(.dashboard-chart-id-1, .dashboard-chart-id-2, .dashboard-chart-id-3, .dashboard-chart-id-4,
+  .dashboard-chart-id-15, .dashboard-chart-id-16, .dashboard-chart-id-17, .dashboard-chart-id-18,
+  .dashboard-chart-id-25, .dashboard-chart-id-26, .dashboard-chart-id-27, .dashboard-chart-id-28,
+  .dashboard-chart-id-35, .dashboard-chart-id-36, .dashboard-chart-id-37, .dashboard-chart-id-38,
+  .dashboard-chart-id-46) .superset-legacy-chart-big-number { justify-content: flex-start
+  !important; padding-top: 8px; overflow: visible !important; }
+
+  :is(.dashboard-chart-id-1, .dashboard-chart-id-2, .dashboard-chart-id-3, .dashboard-chart-id-4,
+  .dashboard-chart-id-15, .dashboard-chart-id-16, .dashboard-chart-id-17, .dashboard-chart-id-18,
+  .dashboard-chart-id-25, .dashboard-chart-id-26, .dashboard-chart-id-27, .dashboard-chart-id-28,
+  .dashboard-chart-id-35, .dashboard-chart-id-36, .dashboard-chart-id-37, .dashboard-chart-id-38,
+  .dashboard-chart-id-46) .superset-legacy-chart-big-number .header-line { font-size:
+  clamp(32px, 3.2vw, 64px) !important; line-height: 1 !important; height: 72px !important;
+  min-height: 72px; margin: 0 !important; align-items: center !important; color: #28C795
+  !important; }
+
+  /* aligned-dashboard-kpis:end */
+
+  '
+slug: null
+certified_by: ''
+certification_details: ''
+published: false
+uuid: a4ce0dfd-abf7-40ce-882c-dad65b1a31a0
+position:
+  CHART-active-buyers-45:
+    children: []
+    id: CHART-active-buyers-45
+    meta:
+      chartId: 45
+      height: 52
+      sliceName: "\u0422\u043E\u043F-10 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\
+        \u0435\u043B\u0435\u0439 \u043F\u043E \u043A\u043E\u043B\u0438\u0447\u0435\
+        \u0441\u0442\u0432\u0443 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+      uuid: 93c8fbe8-59ea-4dd8-9a10-d58af53a41b8
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-activity
+    - ROW-active-buyers-ranking
+    type: CHART
+  CHART-active-buyers-46:
+    children: []
+    id: CHART-active-buyers-46
+    meta:
+      chartId: 46
+      height: 22
+      sliceName: "\u041C\u0430\u043A\u0441\u0438\u043C\u0443\u043C \u043F\u043E\u043A\
+        \u0443\u043F\u043E\u043A \u0443 \u043E\u0434\u043D\u043E\u0433\u043E \u043F\
+        \u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044F"
+      uuid: 35e1581f-97f4-4648-a330-d3545d7804f7
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - ROW-coursework-38
+    type: CHART
+  CHART-coursework-1:
+    children: []
+    id: CHART-coursework-1
+    meta:
+      chartId: 1
+      height: 22
+      sliceName: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\
+        \u043E\u043A\u0443\u043F\u043E\u043A"
+      uuid: c3a35e53-2337-47cd-9a27-ed7810fc1d2b
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - ROW-coursework-5
+    type: CHART
+  CHART-coursework-10:
+    children: []
+    id: CHART-coursework-10
+    meta:
+      chartId: 10
+      height: 55
+      sliceName: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\
+        \u043E\u043A\u0443\u043F\u043E\u043A \u0438 \u043A\u0432\u0430\u0440\u0442\
+        \u0430\u043B\u044C\u043D\u043E\u0435 \u0438\u0437\u043C\u0435\u043D\u0435\u043D\
+        \u0438\u0435"
+      uuid: a00b4905-f90b-4b27-bd48-3804ebc9c0dc
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-dynamics
+    - ROW-coursework-16
+    type: CHART
+  CHART-coursework-11:
+    children: []
+    id: CHART-coursework-11
+    meta:
+      chartId: 11
+      height: 58
+      sliceName: "\u041F\u043E\u043A\u0443\u043F\u043A\u0438 \u0438 \u0441\u0440\u0435\
+        \u0434\u043D\u0438\u0439 \u0447\u0435\u043A \u043F\u043E \u0434\u043D\u044F\
+        \u043C \u043D\u0435\u0434\u0435\u043B\u0438"
+      uuid: b0570052-1104-42fd-998d-20a09b2e9390
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-dynamics
+    - ROW-coursework-16
+    type: CHART
+  CHART-coursework-12:
+    children: []
+    id: CHART-coursework-12
+    meta:
+      chartId: 12
+      height: 61
+      sliceName: "\u0420\u0430\u0437\u043C\u0435\u0440 \u043A\u043E\u0440\u0437\u0438\
+        \u043D\u044B \u0438 \u0441\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\
+        \u043A"
+      uuid: 666ccd7b-c0e7-4460-944d-183f0f4a36c8
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-size
+    - ROW-coursework-22
+    type: CHART
+  CHART-coursework-13:
+    children: []
+    id: CHART-coursework-13
+    meta:
+      chartId: 13
+      height: 52
+      sliceName: "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A \u043F\
+        \u043E \u0441\u043F\u043E\u0441\u043E\u0431\u0430\u043C \u043E\u043F\u043B\
+        \u0430\u0442\u044B"
+      uuid: 9e1bf607-f072-4fdd-b98f-aa7bb5e2dc92
+      width: 7
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-payments
+    - ROW-coursework-28
+    type: CHART
+  CHART-coursework-14:
+    children: []
+    id: CHART-coursework-14
+    meta:
+      chartId: 14
+      height: 39
+      sliceName: "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u0438 \u043F\
+        \u043E \u0441\u043F\u043E\u0441\u043E\u0431\u0430\u043C \u043E\u043F\u043B\
+        \u0430\u0442\u044B"
+      uuid: b58558db-464d-4e8b-b8de-a264748ab92f
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-payments
+    - ROW-coursework-31
+    type: CHART
+  CHART-coursework-15:
+    children: []
+    id: CHART-coursework-15
+    meta:
+      chartId: 15
+      height: 22
+      sliceName: "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438 \u0437\
+        \u0430 \u0432\u0441\u044E \u0438\u0441\u0442\u043E\u0440\u0438\u044E"
+      uuid: 231b6de3-d3d2-442d-a138-04cddd3ac465
+      width: 2
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - ROW-coursework-38
+    type: CHART
+  CHART-coursework-16:
+    children: []
+    id: CHART-coursework-16
+    meta:
+      chartId: 16
+      height: 22
+      sliceName: "\u041F\u043E\u0432\u0442\u043E\u0440\u043D\u044B\u0435 \u043F\u043E\
+        \u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438, %"
+      uuid: ba259e95-27b9-4648-8abd-b6435ffb7b6a
+      width: 2
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - ROW-coursework-38
+    type: CHART
+  CHART-coursework-17:
+    children: []
+    id: CHART-coursework-17
+    meta:
+      chartId: 17
+      height: 22
+      sliceName: "\u041F\u043E\u043A\u0443\u043F\u043E\u043A \u043D\u0430 \u043F\u043E\
+        \u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044F"
+      uuid: 243239cc-75a0-4ca7-a84c-7b38365732bf
+      width: 2
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - ROW-coursework-38
+    type: CHART
+  CHART-coursework-18:
+    children: []
+    id: CHART-coursework-18
+    meta:
+      chartId: 18
+      height: 22
+      sliceName: "\u041C\u0435\u0434\u0438\u0430\u043D\u043D\u0430\u044F \u0434\u0430\
+        \u0432\u043D\u043E\u0441\u0442\u044C \u043F\u043E\u043A\u0443\u043F\u043A\u0438\
+        , \u0434\u043D\u0435\u0439"
+      uuid: ebb1eeba-1227-4138-b209-73288ed1e2e9
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - ROW-coursework-38
+    type: CHART
+  CHART-coursework-19:
+    children: []
+    id: CHART-coursework-19
+    meta:
+      chartId: 19
+      height: 49
+      sliceName: "\u0421\u043E\u0441\u0442\u0430\u0432 \u043F\u043E\u043A\u0443\u043F\
+        \u0430\u0442\u0435\u043B\u0435\u0439 \u043F\u043E RFM-\u0441\u0435\u0433\u043C\
+        \u0435\u043D\u0442\u0430\u043C"
+      uuid: 6d490b1d-a27e-44df-9f87-460078784f47
+      width: 5
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-rfm
+    - ROW-coursework-43
+    type: CHART
+  CHART-coursework-2:
+    children: []
+    id: CHART-coursework-2
+    meta:
+      chartId: 2
+      height: 22
+      sliceName: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\
+        \u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0435\u0439"
+      uuid: f837317a-fadd-450b-bc7a-9d687d24a351
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - ROW-coursework-5
+    type: CHART
+  CHART-coursework-20:
+    children: []
+    id: CHART-coursework-20
+    meta:
+      chartId: 20
+      height: 47
+      sliceName: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\
+        \u043A \u043F\u043E RFM-\u0441\u0435\u0433\u043C\u0435\u043D\u0442\u0430\u043C"
+      uuid: dd213ef1-bf35-499c-a56c-5a4c53269a25
+      width: 7
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-rfm
+    - ROW-coursework-43
+    type: CHART
+  CHART-coursework-21:
+    children: []
+    id: CHART-coursework-21
+    meta:
+      chartId: 21
+      height: 64
+      sliceName: "\u0420\u0430\u0441\u043F\u0440\u0435\u0434\u0435\u043B\u0435\u043D\
+        \u0438\u0435 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0435\u0439\
+        \ \u043F\u043E \u0447\u0438\u0441\u043B\u0443 \u043F\u043E\u043A\u0443\u043F\
+        \u043E\u043A"
+      uuid: 4413f3ec-890e-4fda-a1cd-dd21bc381bd3
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-activity
+    - ROW-behavior-frequency-recency
+    type: CHART
+  CHART-coursework-22:
+    children: []
+    id: CHART-coursework-22
+    meta:
+      chartId: 22
+      height: 64
+      sliceName: "\u0414\u0430\u0432\u043D\u043E\u0441\u0442\u044C \u043F\u043E\u0441\
+        \u043B\u0435\u0434\u043D\u0435\u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0438"
+      uuid: 6de50cd2-a284-4be7-9225-dc4dfc471a12
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-activity
+    - ROW-behavior-frequency-recency
+    type: CHART
+  CHART-coursework-23:
+    children: []
+    id: CHART-coursework-23
+    meta:
+      chartId: 23
+      height: 65
+      sliceName: "\u041C\u0430\u0442\u0440\u0438\u0446\u0430 RFM: \u0434\u0430\u0432\
+        \u043D\u043E\u0441\u0442\u044C \u0438 \u0447\u0430\u0441\u0442\u043E\u0442\
+        \u0430"
+      uuid: 9509daa5-31b5-4f03-b464-0845d99ea3b7
+      width: 5
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-rfm
+    - ROW-behavior-rfm-details
+    type: CHART
+  CHART-coursework-24:
+    children: []
+    id: CHART-coursework-24
+    meta:
+      chartId: 24
+      height: 45
+      sliceName: "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u0438 RFM-\u0441\
+        \u0435\u0433\u043C\u0435\u043D\u0442\u043E\u0432"
+      uuid: 745ab72e-3dba-41f4-84e6-6ec5e517712e
+      width: 7
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-rfm
+    - ROW-behavior-rfm-details
+    type: CHART
+  CHART-coursework-25:
+    children: []
+    id: CHART-coursework-25
+    meta:
+      chartId: 25
+      height: 22
+      sliceName: "\u041F\u0440\u043E\u0434\u0430\u043D\u043E \u0435\u0434\u0438\u043D\
+        \u0438\u0446 \u0442\u043E\u0432\u0430\u0440\u0430"
+      uuid: 7678ab3f-3c68-4122-a730-e9c63fc65e7c
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - ROW-coursework-59
+    type: CHART
+  CHART-coursework-26:
+    children: []
+    id: CHART-coursework-26
+    meta:
+      chartId: 26
+      height: 22
+      sliceName: "\u041A\u0443\u043F\u043B\u0435\u043D\u043E \u0440\u0430\u0437\u043D\
+        \u044B\u0445 \u0442\u043E\u0432\u0430\u0440\u043E\u0432"
+      uuid: 40615126-49bc-4449-9cff-891ba302797b
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - ROW-coursework-59
+    type: CHART
+  CHART-coursework-27:
+    children: []
+    id: CHART-coursework-27
+    meta:
+      chartId: 27
+      height: 22
+      sliceName: "\u0422\u043E\u0432\u0430\u0440\u043D\u044B\u0445 \u043A\u0430\u0442\
+        \u0435\u0433\u043E\u0440\u0438\u0439"
+      uuid: e0942edf-2bcd-4b9c-8652-ce2d2b71ee9a
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - ROW-coursework-59
+    type: CHART
+  CHART-coursework-28:
+    children: []
+    id: CHART-coursework-28
+    meta:
+      chartId: 28
+      height: 22
+      sliceName: "\u0422\u043E\u0432\u0430\u0440\u043E\u0432 \u0432 \u043E\u0434\u043D\
+        \u043E\u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0435"
+      uuid: 8911416a-2467-4906-8512-6181f17e7363
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - ROW-coursework-59
+    type: CHART
+  CHART-coursework-29:
+    children: []
+    id: CHART-coursework-29
+    meta:
+      chartId: 29
+      height: 51
+      sliceName: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u0442\
+        \u043E\u0432\u0430\u0440\u043E\u0432 \u0438 \u0441\u0443\u043C\u043C\u0430\
+        \ \u043F\u043E\u043A\u0443\u043F\u043E\u043A \u043F\u043E \u043A\u0430\u0442\
+        \u0435\u0433\u043E\u0440\u0438\u044F\u043C"
+      uuid: dc5e1c09-0503-4c62-8eda-4726c266e6b7
+      width: 7
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-categories
+    - ROW-coursework-64
+    type: CHART
+  CHART-coursework-3:
+    children: []
+    id: CHART-coursework-3
+    meta:
+      chartId: 3
+      height: 22
+      sliceName: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\
+        \u043A"
+      uuid: cb9bdacc-4b39-418e-b287-cfb7d702ee62
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - ROW-coursework-5
+    type: CHART
+  CHART-coursework-30:
+    children: []
+    id: CHART-coursework-30
+    meta:
+      chartId: 30
+      height: 51
+      sliceName: "\u0414\u043E\u043B\u0438 \u043A\u0430\u0442\u0435\u0433\u043E\u0440\
+        \u0438\u0439 \u0432 \u0441\u0443\u043C\u043C\u0435 \u043F\u043E\u043A\u0443\
+        \u043F\u043E\u043A"
+      uuid: 4866a928-d3b8-41cb-bd1c-e0a8bb43a4d1
+      width: 5
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-categories
+    - ROW-coursework-64
+    type: CHART
+  CHART-coursework-31:
+    children: []
+    id: CHART-coursework-31
+    meta:
+      chartId: 31
+      height: 63
+      sliceName: "\u0422\u043E\u043F-15 \u0442\u043E\u0432\u0430\u0440\u043E\u0432\
+        \ \u043F\u043E \u043A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u0443\
+        \ \u0435\u0434\u0438\u043D\u0438\u0446"
+      uuid: 0ea2f6b1-8990-4876-b2be-89bf8a22e302
+      width: 7
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-brands
+    - ROW-coursework-71
+    type: CHART
+  CHART-coursework-32:
+    children: []
+    id: CHART-coursework-32
+    meta:
+      chartId: 32
+      height: 63
+      sliceName: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\
+        \u043A \u043F\u043E \u0431\u0440\u0435\u043D\u0434\u0430\u043C"
+      uuid: a2689cd8-ff60-4c23-87ed-10d96c6b2b2d
+      width: 5
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-brands
+    - ROW-coursework-71
+    type: CHART
+  CHART-coursework-33:
+    children: []
+    id: CHART-coursework-33
+    meta:
+      chartId: 33
+      height: 48
+      sliceName: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\
+        \u043A \u043F\u043E \u043A\u0430\u0442\u0435\u0433\u043E\u0440\u0438\u044F\
+        \u043C \u0438 \u043A\u0432\u0430\u0440\u0442\u0430\u043B\u0430\u043C"
+      uuid: dd296f49-2173-40ba-9973-a91e63dc129a
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-categories
+    - ROW-coursework-67
+    type: CHART
+  CHART-coursework-34:
+    children: []
+    id: CHART-coursework-34
+    meta:
+      chartId: 34
+      height: 55
+      sliceName: "\u0422\u043E\u043F-20 \u0442\u043E\u0432\u0430\u0440\u043E\u0432\
+        \ \u043F\u043E \u0441\u0443\u043C\u043C\u0435 \u043F\u043E\u043A\u0443\u043F\
+        \u043E\u043A"
+      uuid: 85c1005d-ce6d-4443-8b0d-fc7fec7a00f8
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-brands
+    - ROW-coursework-74
+    type: CHART
+  CHART-coursework-35:
+    children: []
+    id: CHART-coursework-35
+    meta:
+      chartId: 35
+      height: 22
+      sliceName: "\u0421\u0442\u0440\u0430\u043D \u043F\u043E\u043A\u0443\u043F\u0430\
+        \u0442\u0435\u043B\u0435\u0439"
+      uuid: bd6403fc-8c02-455b-80bd-e5c6b681df0d
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - ROW-coursework-79
+    type: CHART
+  CHART-coursework-36:
+    children: []
+    id: CHART-coursework-36
+    meta:
+      chartId: 36
+      height: 22
+      sliceName: "\u0421\u0442\u0440\u0430\u043D \u0434\u043E\u0441\u0442\u0430\u0432\
+        \u043A\u0438"
+      uuid: 32c790b3-00aa-468a-ac3b-8a81de847d72
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - ROW-coursework-79
+    type: CHART
+  CHART-coursework-37:
+    children: []
+    id: CHART-coursework-37
+    meta:
+      chartId: 37
+      height: 22
+      sliceName: "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438 \u0432\
+        \u044B\u0431\u0440\u0430\u043D\u043D\u043E\u0433\u043E \u043F\u0435\u0440\u0438\
+        \u043E\u0434\u0430"
+      uuid: ec98fe04-99e0-4926-9301-8289ea66c34a
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - ROW-coursework-79
+    type: CHART
+  CHART-coursework-38:
+    children: []
+    id: CHART-coursework-38
+    meta:
+      chartId: 38
+      height: 22
+      sliceName: "\u0421\u0442\u0440\u0430\u043D\u0430 \u0434\u043E\u0441\u0442\u0430\
+        \u0432\u043A\u0438 \u043E\u0442\u043B\u0438\u0447\u0430\u0435\u0442\u0441\u044F\
+        , %"
+      uuid: f00ce16b-1840-407c-aba3-fa99e3bd5b8c
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - ROW-coursework-79
+    type: CHART
+  CHART-coursework-39:
+    children: []
+    id: CHART-coursework-39
+    meta:
+      chartId: 39
+      height: 59
+      sliceName: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\
+        \u043A \u043D\u0430 \u043A\u0430\u0440\u0442\u0435 \u0441\u0442\u0440\u0430\
+        \u043D \u043F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0435\u0439"
+      uuid: 0a6a2db7-d8a4-41f6-9371-d1498df8dc03
+      width: 7
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-customers
+    - ROW-coursework-84
+    type: CHART
+  CHART-coursework-4:
+    children: []
+    id: CHART-coursework-4
+    meta:
+      chartId: 4
+      height: 22
+      sliceName: "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A"
+      uuid: 851b7df6-0acc-419a-b0fa-c25592fff5dd
+      width: 3
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - ROW-coursework-5
+    type: CHART
+  CHART-coursework-40:
+    children: []
+    id: CHART-coursework-40
+    meta:
+      chartId: 40
+      height: 60
+      sliceName: "\u0422\u043E\u043F-15 \u0441\u0442\u0440\u0430\u043D \u043F\u043E\
+        \u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0435\u0439 \u043F\u043E \u0441\
+        \u0443\u043C\u043C\u0435 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+      uuid: 5036be6e-d033-4636-95fe-c4a5eb1e3144
+      width: 5
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-customers
+    - ROW-coursework-84
+    type: CHART
+  CHART-coursework-41:
+    children: []
+    id: CHART-coursework-41
+    meta:
+      chartId: 41
+      height: 45
+      sliceName: "\u0422\u043E\u043F-15 \u0441\u0442\u0440\u0430\u043D \u0434\u043E\
+        \u0441\u0442\u0430\u0432\u043A\u0438 \u043F\u043E \u043A\u043E\u043B\u0438\
+        \u0447\u0435\u0441\u0442\u0432\u0443 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+      uuid: e33b8ee8-c60d-48ac-8384-9bb134a017e9
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-shipping
+    - ROW-geo-shipping
+    type: CHART
+  CHART-coursework-42:
+    children: []
+    id: CHART-coursework-42
+    meta:
+      chartId: 42
+      height: 45
+      sliceName: "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A: \u0442\
+        \u043E\u043F-10 \u0441\u0442\u0440\u0430\u043D \u043F\u043E \u0441\u0443\u043C\
+        \u043C\u0435 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+      uuid: 505a6b18-74b3-48d7-9f0b-27a4d6001019
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-average-check
+    - ROW-geo-average-check
+    type: CHART
+  CHART-coursework-43:
+    children: []
+    id: CHART-coursework-43
+    meta:
+      chartId: 43
+      height: 54
+      sliceName: "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u0438 \u043F\
+        \u043E \u0441\u0442\u0440\u0430\u043D\u0430\u043C \u043F\u043E\u043A\u0443\
+        \u043F\u0430\u0442\u0435\u043B\u0435\u0439"
+      uuid: 9938ab7b-c51e-4180-83d6-bc1a66bcbd3a
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-customers
+    - ROW-coursework-92
+    type: CHART
+  CHART-coursework-5:
+    children: []
+    id: CHART-coursework-5
+    meta:
+      chartId: 5
+      height: 52
+      sliceName: "\u041F\u043E\u043A\u0443\u043F\u043A\u0438, \u043F\u043E\u043A\u0443\
+        \u043F\u0430\u0442\u0435\u043B\u0438 \u0438 \u0441\u0443\u043C\u043C\u0430\
+        \ \u043F\u043E\u043A\u0443\u043F\u043E\u043A \u043F\u043E \u0433\u043E\u0434\
+        \u0430\u043C"
+      uuid: dbcd9ead-f3bf-4a01-a9b5-d67434c5cca2
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-dynamics
+    - ROW-coursework-12
+    type: CHART
+  CHART-coursework-6:
+    children: []
+    id: CHART-coursework-6
+    meta:
+      chartId: 6
+      height: 52
+      sliceName: "\u0414\u043E\u043B\u044F \u043F\u043E\u043A\u0443\u043F\u043E\u043A\
+        \ \u043F\u043E \u0441\u043F\u043E\u0441\u043E\u0431\u0430\u043C \u043E\u043F\
+        \u043B\u0430\u0442\u044B"
+      uuid: 467c7084-c520-4284-bff8-f0171b537c84
+      width: 5
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-payments
+    - ROW-coursework-28
+    type: CHART
+  CHART-coursework-8:
+    children: []
+    id: CHART-coursework-8
+    meta:
+      chartId: 8
+      height: 62
+      sliceName: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u0438\
+        \ \u0441\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\
+        \ \u043F\u043E \u0434\u0438\u0430\u043F\u0430\u0437\u043E\u043D\u0430\u043C"
+      uuid: b5a9f6e0-f295-444a-ba48-52c4d0b47fa2
+      width: 6
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-size
+    - ROW-coursework-22
+    type: CHART
+  CHART-range-summary-44:
+    children: []
+    id: CHART-range-summary-44
+    meta:
+      chartId: 44
+      height: 38
+      sliceName: "\u041F\u043E\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u0438 \u043F\
+        \u043E\u043A\u0443\u043F\u043E\u043A \u043F\u043E \u0434\u0438\u0430\u043F\
+        \u0430\u0437\u043E\u043D\u0430\u043C \u0441\u0443\u043C\u043C\u044B"
+      uuid: d7a15494-20ae-4036-aa39-8b6870db5170
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-size
+    - ROW-range-summary-table
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children:
+    - TABS-coursework-main
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: "\u041F\u043E\u0432\u0435\u0434\u0435\u043D\u0438\u0435 \u043F\u043E\u043A\
+        \u0443\u043F\u0430\u0442\u0435\u043B\u0435\u0439 \u044D\u043B\u0435\u043A\u0442\
+        \u0440\u043E\u043D\u043D\u043E\u0439 \u043A\u043E\u043C\u043C\u0435\u0440\u0446\
+        \u0438\u0438"
+    type: HEADER
+  MARKDOWN-coursework-100:
+    children: []
+    id: MARKDOWN-coursework-100
+    meta:
+      code: "### RFM: \u0441\u043D\u0438\u043C\u043E\u043A \u043D\u0430 31.08.2025\n\
+        **R** \u2014 \u0447\u0438\u0441\u043B\u043E \u0434\u043D\u0435\u0439 \u043E\
+        \u0442 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\u0439 \u043F\u043E\
+        \u043A\u0443\u043F\u043A\u0438 \u0434\u043E \u0434\u0430\u0442\u044B \u0441\
+        \u043D\u0438\u043C\u043A\u0430: \u226487 \u2192 5; \u2264197 \u2192 4; \u2264\
+        351 \u2192 3; \u2264603 \u2192 2; \u0431\u043E\u043B\u044C\u0448\u0435 \u2192\
+        \ 1.\n\n**F** \u2014 \u0447\u0438\u0441\u043B\u043E \u043F\u043E\u043A\u0443\
+        \u043F\u043E\u043A: \u22642 \u2192 1; \u22643 \u2192 2; \u22644 \u2192 3;\
+        \ \u22645 \u2192 4; \u0431\u043E\u043B\u044C\u0448\u0435 \u2192 5.\n\n**M**\
+        \ \u2014 \u0441\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\
+        \u043A: \u22643561,69 \u2192 1; \u22645864,52 \u2192 2; \u22648259,67 \u2192\
+        \ 3; \u226411488,52 \u2192 4; \u0431\u043E\u043B\u044C\u0448\u0435 \u2192\
+        \ 5.\n\n\u041F\u043E\u0440\u043E\u0433\u0438 \u0432\u0437\u044F\u0442\u044B\
+        \ \u0438\u0437 \u0434\u0438\u0441\u043A\u0440\u0435\u0442\u043D\u044B\u0445\
+        \ \u043A\u0432\u0430\u043D\u0442\u0438\u043B\u0435\u0439 20/40/60/80%. \u0421\
+        \u043E\u0432\u043F\u0430\u0434\u0430\u044E\u0449\u0438\u0435 \u0437\u043D\u0430\
+        \u0447\u0435\u043D\u0438\u044F \u043F\u043E\u043B\u0443\u0447\u0430\u044E\u0442\
+        \ \u043E\u0434\u0438\u043D\u0430\u043A\u043E\u0432\u0443\u044E \u043E\u0446\
+        \u0435\u043D\u043A\u0443, \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u0433\
+        \u0440\u0443\u043F\u043F\u044B \u043D\u0435 \u043E\u0431\u044F\u0437\u0430\
+        \u043D\u044B \u0431\u044B\u0442\u044C \u0440\u0430\u0432\u043D\u044B\u043C\
+        \u0438.\n\n\u041F\u0440\u0430\u0432\u0438\u043B\u0430 \u043F\u0440\u0438\u043C\
+        \u0435\u043D\u044F\u044E\u0442\u0441\u044F \u043F\u043E \u043F\u043E\u0440\
+        \u044F\u0434\u043A\u0443:\n1. R \u2265 4, F \u2265 4, M \u2265 4 \u2014 \xAB\
+        \u041D\u0435\u0434\u0430\u0432\u043D\u0438\u0435, \u0432\u044B\u0441\u043E\
+        \u043A\u0430\u044F \u0447\u0430\u0441\u0442\u043E\u0442\u0430 \u0438 \u0441\
+        \u0443\u043C\u043C\u0430\xBB.\n2. \u041E\u0441\u0442\u0430\u043B\u044C\u043D\
+        \u044B\u0435 \u0441 R \u2265 4 \u2014 \xAB\u0414\u0440\u0443\u0433\u0438\u0435\
+        \ \u043D\u0435\u0434\u0430\u0432\u043D\u0438\u0435 \u043F\u043E\u043A\u0443\
+        \u043F\u0430\u0442\u0435\u043B\u0438\xBB.\n3. R = 3 \u2014 \xAB\u0421\u0440\
+        \u0435\u0434\u043D\u044F\u044F \u0434\u0430\u0432\u043D\u043E\u0441\u0442\u044C\
+        \ \u043F\u043E\u043A\u0443\u043F\u043A\u0438\xBB.\n4. \u0421\u0440\u0435\u0434\
+        \u0438 \u043E\u0441\u0442\u0430\u0432\u0448\u0438\u0445\u0441\u044F F \u2265\
+        \ 4 \u0438\u043B\u0438 M \u2265 4 \u2014 \xAB\u0414\u0430\u0432\u043D\u0438\
+        \u0435, \u0432\u044B\u0441\u043E\u043A\u0430\u044F \u0447\u0430\u0441\u0442\
+        \u043E\u0442\u0430 \u0438\u043B\u0438 \u0441\u0443\u043C\u043C\u0430\xBB.\n\
+        5. \u041E\u0441\u0442\u0430\u043B\u044C\u043D\u044B\u0435 \u2014 \xAB\u0414\
+        \u0440\u0443\u0433\u0438\u0435 \u0434\u0430\u0432\u043D\u0438\u0435 \u043F\
+        \u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438\xBB.\n\n### \u0424\u0438\
+        \u043B\u044C\u0442\u0440\u044B \u0438 \u043E\u0431\u043D\u043E\u0432\u043B\
+        \u0435\u043D\u0438\u0435\n\u0424\u0438\u043B\u044C\u0442\u0440 \xAB\u041F\u0435\
+        \u0440\u0438\u043E\u0434 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\xBB \u0432\
+        \u044B\u0431\u0438\u0440\u0430\u0435\u0442 \u0432\u0441\u044E \u0438\u0441\
+        \u0442\u043E\u0440\u0438\u044E \u0438\u043B\u0438 \u043E\u0434\u0438\u043D\
+        \ \u043A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0439 \u0433\
+        \u043E\u0434 \u0438 \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u0435\u0442\
+        \ \u043D\u0430 \u043E\u0431\u0437\u043E\u0440, \u0442\u043E\u0432\u0430\u0440\
+        \u044B \u0438 \u0433\u0435\u043E\u0433\u0440\u0430\u0444\u0438\u044E. \u041F\
+        \u043E\u0432\u0435\u0434\u0435\u043D\u0438\u0435 \u043F\u043E\u043A\u0443\u043F\
+        \u0430\u0442\u0435\u043B\u0435\u0439 \u0438 RFM \u2014 \u043E\u0442\u0434\u0435\
+        \u043B\u044C\u043D\u044B\u0439 \u0441\u043D\u0438\u043C\u043E\u043A \u0437\
+        \u0430 \u0432\u0441\u044E \u0438\u0441\u0442\u043E\u0440\u0438\u044E, \u0444\
+        \u0438\u043B\u044C\u0442\u0440 \u043D\u0430 \u043D\u0438\u0445 \u043D\u0435\
+        \ \u0434\u0435\u0439\u0441\u0442\u0432\u0443\u0435\u0442. \u041A\u0432\u0430\
+        \u0440\u0442\u0430\u043B\u044C\u043D\u043E\u0435 \u0438\u0437\u043C\u0435\u043D\
+        \u0435\u043D\u0438\u0435 \u0440\u0430\u0441\u0441\u0447\u0438\u0442\u0430\u043D\
+        \u043E \u0434\u043E \u043F\u0440\u0438\u043C\u0435\u043D\u0435\u043D\u0438\
+        \u044F \u0444\u0438\u043B\u044C\u0442\u0440\u0430 \u0433\u043E\u0434\u0430\
+        \ \u0438 \u0441\u043E\u0445\u0440\u0430\u043D\u044F\u0435\u0442 \u0441\u0440\
+        \u0430\u0432\u043D\u0435\u043D\u0438\u0435 \u0441 \u043F\u0440\u0435\u0434\
+        \u044B\u0434\u0443\u0449\u0438\u043C \u043F\u043E\u043B\u043D\u044B\u043C\
+        \ \u043A\u0432\u0430\u0440\u0442\u0430\u043B\u043E\u043C.\n\n\u0413\u0440\u0430\
+        \u0444\u0438\u043A\u0438 \u0447\u0438\u0442\u0430\u044E\u0442 \u0437\u0430\
+        \u0440\u0430\u043D\u0435\u0435 \u0440\u0430\u0441\u0441\u0447\u0438\u0442\u0430\
+        \u043D\u043D\u044B\u0435 \u0432\u0438\u0442\u0440\u0438\u043D\u044B **mart.dash_***.\
+        \ \u041D\u043E\u0432\u044B\u0435 \u0441\u0442\u0440\u043E\u043A\u0438 \u0438\
+        \u0441\u0445\u043E\u0434\u043D\u044B\u0445 \u0442\u0430\u0431\u043B\u0438\u0446\
+        \ \u043F\u043E\u044F\u0432\u044F\u0442\u0441\u044F \u0432 \u0434\u0430\u0448\
+        \u0431\u043E\u0440\u0434\u0435 \u043F\u043E\u0441\u043B\u0435 \u043E\u0431\
+        \u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F \u043C\u0430\u0442\u0435\u0440\
+        \u0438\u0430\u043B\u0438\u0437\u043E\u0432\u0430\u043D\u043D\u044B\u0445 \u0432\
+        \u0438\u0442\u0440\u0438\u043D. \u0414\u043B\u044F \u0442\u0435\u043A\u0443\
+        \u0449\u0435\u0433\u043E \u0441\u0442\u0430\u0442\u0438\u0447\u0435\u0441\u043A\
+        \u043E\u0433\u043E \u0443\u0447\u0435\u0431\u043D\u043E\u0433\u043E \u043D\
+        \u0430\u0431\u043E\u0440\u0430 \u0430\u0432\u0442\u043E\u043C\u0430\u0442\u0438\
+        \u0447\u0435\u0441\u043A\u043E\u0435 \u043E\u0431\u043D\u043E\u0432\u043B\u0435\
+        \u043D\u0438\u0435 \u043D\u0435 \u0442\u0440\u0435\u0431\u0443\u0435\u0442\
+        \u0441\u044F. \u0418\u0441\u0445\u043E\u0434\u043D\u044B\u0435 \u0442\u0430\
+        \u0431\u043B\u0438\u0446\u044B \u043D\u0435 \u0438\u0437\u043C\u0435\u043D\
+        \u044F\u043B\u0438\u0441\u044C.\n"
+      height: 65
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-about
+    - ROW-coursework-99
+    type: MARKDOWN
+  MARKDOWN-coursework-98:
+    children: []
+    id: MARKDOWN-coursework-98
+    meta:
+      code: "### \u0418\u0441\u0442\u043E\u0447\u043D\u0438\u043A \u0438 \u043E\u0445\
+        \u0432\u0430\u0442\n\u0423\u0447\u0435\u0431\u043D\u044B\u0439 \u0441\u0438\
+        \u043D\u0442\u0435\u0442\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u043D\u0430\
+        \u0431\u043E\u0440 \u044D\u043B\u0435\u043A\u0442\u0440\u043E\u043D\u043D\u043E\
+        \u0439 \u043A\u043E\u043C\u043C\u0435\u0440\u0446\u0438\u0438 (Kaggle, Nael\
+        \ Aqel). \u0418\u0441\u0445\u043E\u0434\u043D\u044B\u0435 \u0442\u0430\u0431\
+        \u043B\u0438\u0446\u044B: **2 000 000 \u043F\u043E\u043A\u0443\u043F\u0430\
+        \u0442\u0435\u043B\u0435\u0439, 8 000 000 \u0437\u0430\u043A\u0430\u0437\u043E\
+        \u0432, 20 000 \u0442\u043E\u0432\u0430\u0440\u043E\u0432, 20 000 000 \u0441\
+        \u0442\u0440\u043E\u043A \u0437\u0430\u043A\u0430\u0437\u043E\u0432, 4 000\
+        \ 000 \u043E\u0442\u0437\u044B\u0432\u043E\u0432** \u2014 \u0432\u0441\u0435\
+        \u0433\u043E 34 020 000 \u0437\u0430\u043F\u0438\u0441\u0435\u0439.\n\n\u041F\
+        \u0435\u0440\u0438\u043E\u0434 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\
+        : **31.08.2021\u201330.08.2025**. \u041F\u043E\u043B\u043D\u044B\u0435 \u043A\
+        \u0430\u043B\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0435 \u0433\u043E\u0434\
+        \u044B \u2014 2022\u20132024. \u0413\u043E\u0434\u044B 2021 \u0438 2025, \u0430\
+        \ \u0442\u0430\u043A\u0436\u0435 \u043A\u0440\u0430\u0439\u043D\u0438\u0435\
+        \ \u043A\u0432\u0430\u0440\u0442\u0430\u043B\u044B \u0438 \u043C\u0435\u0441\
+        \u044F\u0446\u044B \u043F\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u043B\u0435\
+        \u043D\u044B \u0447\u0430\u0441\u0442\u0438\u0447\u043D\u043E. \xAB\u0412\u0435\
+        \u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434\xBB \u2014 \u0432\u0441\u044F\
+        \ \u044D\u0442\u0430 \u0438\u0441\u0442\u043E\u0440\u0438\u044F.\n\n### \u041A\
+        \u0430\u043A\u0438\u0435 \u0437\u0430\u043A\u0430\u0437\u044B \u0441\u0447\
+        \u0438\u0442\u0430\u044E\u0442\u0441\u044F \u043F\u043E\u043A\u0443\u043F\u043A\
+        \u0430\u043C\u0438\n\u0424\u043B\u0430\u0433 **is_purchase**: \u0443 \u0437\
+        \u0430\u043A\u0430\u0437\u0430 \u0435\u0441\u0442\u044C \u0442\u043E\u0432\
+        \u0430\u0440\u043D\u044B\u0435 \u043F\u043E\u0437\u0438\u0446\u0438\u0438\
+        , \u0441\u0443\u043C\u043C\u0430 \u043F\u043E\u043B\u043E\u0436\u0438\u0442\
+        \u0435\u043B\u044C\u043D\u0430 \u0438 \u0441\u043E\u0432\u043F\u0430\u0434\
+        \u0430\u0435\u0442 \u0441 \u0441\u0443\u043C\u043C\u043E\u0439 \u043F\u043E\
+        \u0437\u0438\u0446\u0438\u0439. \u042D\u0442\u043E \u0430\u043D\u0430\u043B\
+        \u0438\u0442\u0438\u0447\u0435\u0441\u043A\u043E\u0435 \u043E\u043F\u0440\u0435\
+        \u0434\u0435\u043B\u0435\u043D\u0438\u0435, \u0430 \u043D\u0435 \u043F\u043E\
+        \u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0438\u0435 \u043E\u043F\
+        \u043B\u0430\u0442\u044B \u0438\u043B\u0438 \u0437\u0430\u0432\u0435\u0440\
+        \u0448\u0435\u043D\u0438\u044F \u0434\u043E\u0441\u0442\u0430\u0432\u043A\u0438\
+        . \u0412 \u0430\u043D\u0430\u043B\u0438\u0437 \u0432\u043A\u043B\u044E\u0447\
+        \u0435\u043D\u044B **7 344 075 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\
+        **. **655 925** \u0437\u0430\u043A\u0430\u0437\u043E\u0432 \u0441 \u043D\u0443\
+        \u043B\u0435\u0432\u043E\u0439 \u0441\u0443\u043C\u043C\u043E\u0439 \u0438\
+        \ \u0431\u0435\u0437 \u0442\u043E\u0432\u0430\u0440\u043D\u044B\u0445 \u043F\
+        \u043E\u0437\u0438\u0446\u0438\u0439 \u0438\u0441\u043A\u043B\u044E\u0447\u0435\
+        \u043D\u044B \u0438\u0437 \u043C\u0435\u0442\u0440\u0438\u043A \u043F\u043E\
+        \u043A\u0443\u043F\u043E\u043A.\n\n### \u0424\u043E\u0440\u043C\u0443\u043B\
+        \u044B\n- \u041F\u043E\u043A\u0443\u043F\u043A\u0438 \u2014 \u0447\u0438\u0441\
+        \u043B\u043E \u043F\u043E\u0434\u0445\u043E\u0434\u044F\u0449\u0438\u0445\
+        \ \u0437\u0430\u043A\u0430\u0437\u043E\u0432. \u041F\u043E\u043A\u0443\u043F\
+        \u0430\u0442\u0435\u043B\u0438 \u2014 \u0443\u043D\u0438\u043A\u0430\u043B\
+        \u044C\u043D\u044B\u0435 customer_id \u0432 \u0432\u044B\u0431\u0440\u0430\
+        \u043D\u043D\u043E\u043C \u043F\u0435\u0440\u0438\u043E\u0434\u0435.\n- \u0421\
+        \u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A \u2014\
+        \ SUM(total_amount); \u0432\u0430\u043B\u044E\u0442\u0430 \u0432 \u0438\u0441\
+        \u0445\u043E\u0434\u043D\u0438\u043A\u0435 \u043D\u0435 \u0443\u043A\u0430\
+        \u0437\u0430\u043D\u0430.\n- \u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\
+        \u0435\u043A \u2014 \u0441\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\
+        \u043F\u043E\u043A / \u0447\u0438\u0441\u043B\u043E \u043F\u043E\u043A\u0443\
+        \u043F\u043E\u043A, \u0430 \u043D\u0435 \u0441\u0440\u0435\u0434\u043D\u0435\
+        \u0435 \u0438\u0437 \u0433\u0440\u0443\u043F\u043F\u043E\u0432\u044B\u0445\
+        \ \u0441\u0440\u0435\u0434\u043D\u0438\u0445.\n- \u041A\u043E\u043B\u0438\u0447\
+        \u0435\u0441\u0442\u0432\u043E \u0442\u043E\u0432\u0430\u0440\u043E\u0432\
+        \ \u2014 SUM(quantity), \u0432\u043A\u043B\u044E\u0447\u0430\u044F \u043D\u0435\
+        \u0441\u043A\u043E\u043B\u044C\u043A\u043E \u0435\u0434\u0438\u043D\u0438\u0446\
+        \ \u043E\u0434\u043D\u043E\u0433\u043E \u0442\u043E\u0432\u0430\u0440\u0430\
+        .\n- \u041F\u043E\u043A\u0443\u043F\u043E\u043A \u043D\u0430 \u043F\u043E\u043A\
+        \u0443\u043F\u0430\u0442\u0435\u043B\u044F \u2014 \u0447\u0438\u0441\u043B\
+        \u043E \u043F\u043E\u043A\u0443\u043F\u043E\u043A / \u0443\u043D\u0438\u043A\
+        \u0430\u043B\u044C\u043D\u044B\u0435 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\
+        \u0435\u043B\u0438.\n- \u041A\u0432\u0430\u0440\u0442\u0430\u043B\u044C\u043D\
+        \u043E\u0435 \u0438\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0435 \u2014\
+        \ \u043F\u043E\u043A\u0443\u043F\u043A\u0438 \u0442\u0435\u043A\u0443\u0449\
+        \u0435\u0433\u043E \u043A\u0432\u0430\u0440\u0442\u0430\u043B\u0430 / \u043F\
+        \u043E\u043A\u0443\u043F\u043A\u0438 \u043F\u0440\u0435\u0434\u044B\u0434\u0443\
+        \u0449\u0435\u0433\u043E \u2212 1. \u0420\u0430\u0441\u0441\u0447\u0438\u0442\
+        \u044B\u0432\u0430\u0435\u0442\u0441\u044F \u0442\u043E\u043B\u044C\u043A\u043E\
+        \ \u043C\u0435\u0436\u0434\u0443 \u0434\u0432\u0443\u043C\u044F \u043F\u043E\
+        \u043B\u043D\u044B\u043C\u0438 \u043A\u0432\u0430\u0440\u0442\u0430\u043B\u0430\
+        \u043C\u0438.\n- \u041F\u043E\u043A\u0443\u043F\u043E\u043A \u0432 \u0441\u0440\
+        \u0435\u0434\u043D\u0435\u043C \u0437\u0430 \u0434\u0435\u043D\u044C \u043D\
+        \u0435\u0434\u0435\u043B\u0438 \u2014 \u043F\u043E\u043A\u0443\u043F\u043A\
+        \u0438 \u0432\u044B\u0431\u0440\u0430\u043D\u043D\u043E\u0433\u043E \u0434\
+        \u043D\u044F \u043D\u0435\u0434\u0435\u043B\u0438 / \u0447\u0438\u0441\u043B\
+        \u043E \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0443\u044E\
+        \u0449\u0438\u0445 \u043A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u043D\u044B\
+        \u0445 \u0434\u043D\u0435\u0439 \u0432 \u043F\u0435\u0440\u0438\u043E\u0434\
+        \u0435 \u0434\u0430\u043D\u043D\u044B\u0445.\n- \u041F\u043E\u0432\u0442\u043E\
+        \u0440\u043D\u044B\u0435 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\
+        \u0438 \u2014 \u043D\u0435 \u043C\u0435\u043D\u0435\u0435 \u0434\u0432\u0443\
+        \u0445 \u043F\u043E\u043A\u0443\u043F\u043E\u043A \u0437\u0430 \u0432\u0441\
+        \u044E \u0438\u0441\u0442\u043E\u0440\u0438\u044E; \u0434\u043E\u043B\u044F\
+        \ \u0441\u0447\u0438\u0442\u0430\u0435\u0442\u0441\u044F \u0441\u0440\u0435\
+        \u0434\u0438 \u0432\u0441\u0435\u0445 \u043F\u043E\u043A\u0443\u043F\u0430\
+        \u0442\u0435\u043B\u0435\u0439.\n\n### \u041E\u0433\u0440\u0430\u043D\u0438\
+        \u0447\u0435\u043D\u0438\u044F\n\u041F\u043E\u043A\u0443\u043F\u0430\u0442\
+        \u0435\u043B\u0438 \u043D\u0435 \u0430\u0434\u0434\u0438\u0442\u0438\u0432\
+        \u043D\u044B \u043F\u043E \u0433\u043E\u0434\u0430\u043C, \u0442\u043E\u0432\
+        \u0430\u0440\u0430\u043C \u0438 \u0441\u043F\u043E\u0441\u043E\u0431\u0430\
+        \u043C \u043E\u043F\u043B\u0430\u0442\u044B. \u0421\u0435\u0431\u0435\u0441\
+        \u0442\u043E\u0438\u043C\u043E\u0441\u0442\u0438, \u0441\u043A\u0438\u0434\
+        \u043E\u043A, \u0432\u043E\u0437\u0432\u0440\u0430\u0442\u043E\u0432 \u0438\
+        \ \u043F\u043B\u0430\u043D\u043E\u0432 \u043D\u0435\u0442: \u043F\u0440\u0438\
+        \u0431\u044B\u043B\u044C, \u0440\u0435\u043D\u0442\u0430\u0431\u0435\u043B\
+        \u044C\u043D\u043E\u0441\u0442\u044C, \u0432\u044B\u043F\u043E\u043B\u043D\
+        \u0435\u043D\u0438\u0435 \u043F\u043B\u0430\u043D\u0430 \u043D\u0435 \u0440\
+        \u0430\u0441\u0441\u0447\u0438\u0442\u044B\u0432\u0430\u044E\u0442\u0441\u044F\
+        . \u0420\u0430\u0432\u043D\u043E\u043C\u0435\u0440\u043D\u043E\u0441\u0442\
+        \u044C \u043D\u0435\u043A\u043E\u0442\u043E\u0440\u044B\u0445 \u0433\u0440\
+        \u0430\u0444\u0438\u043A\u043E\u0432 \u043E\u0442\u0440\u0430\u0436\u0430\u0435\
+        \u0442 \u0441\u0438\u043D\u0442\u0435\u0442\u0438\u0447\u0435\u0441\u043A\u0443\
+        \u044E \u0433\u0435\u043D\u0435\u0440\u0430\u0446\u0438\u044E \u0434\u0430\
+        \u043D\u043D\u044B\u0445.\n\n\u041E\u0431\u043D\u0430\u0440\u0443\u0436\u0435\
+        \u043D\u044B **3 196 732 \u0437\u0430\u043A\u0430\u0437\u0430 \u0434\u043E\
+        \ \u0434\u0430\u0442\u044B \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\
+        \u0446\u0438\u0438 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u044F\
+        ** \u0438 **1 599 341 \u043E\u0442\u0437\u044B\u0432 \u0434\u043E \u0440\u0435\
+        \u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438**. \u0418\u0441\u0445\
+        \u043E\u0434\u043D\u044B\u0435 \u0434\u0430\u0442\u044B \u0441\u043E\u0445\
+        \u0440\u0430\u043D\u0435\u043D\u044B, \u0434\u043E\u0431\u0430\u0432\u043B\
+        \u0435\u043D\u044B \u0444\u043B\u0430\u0433\u0438 \u043A\u0430\u0447\u0435\
+        \u0441\u0442\u0432\u0430. \u041F\u043E\u043A\u0443\u043F\u043A\u0438 \u0441\
+        \ \u043D\u0430\u0440\u0443\u0448\u0435\u043D\u043D\u043E\u0439 \u0445\u0440\
+        \u043E\u043D\u043E\u043B\u043E\u0433\u0438\u0435\u0439 \u043D\u0435 \u0443\
+        \u0434\u0430\u043B\u0435\u043D\u044B \u0438\u0437 \u043E\u0431\u0449\u0438\
+        \u0445 \u0441\u0443\u043C\u043C. \u0410\u043D\u0430\u043B\u0438\u0437 \u043A\
+        \u043E\u043D\u0432\u0435\u0440\u0441\u0438\u0438 \u043E\u0442 \u0440\u0435\
+        \u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u0438 \u0438 \u0443\u0434\
+        \u0435\u0440\u0436\u0430\u043D\u0438\u044F \u0437\u0434\u0435\u0441\u044C\
+        \ \u043D\u0435 \u0432\u044B\u043F\u043E\u043B\u043D\u044F\u0435\u0442\u0441\
+        \u044F. \u041E\u0442\u0437\u044B\u0432\u044B \u0432 \u043C\u0435\u0442\u0440\
+        \u0438\u043A\u0438 \u0434\u0430\u0448\u0431\u043E\u0440\u0434\u0430 \u043D\
+        \u0435 \u0432\u043A\u043B\u044E\u0447\u0435\u043D\u044B; \u0441\u0432\u044F\
+        \u0437\u044C \u043E\u0442\u0437\u044B\u0432\u0430 \u0441 \u043F\u0440\u0435\
+        \u0434\u0448\u0435\u0441\u0442\u0432\u0443\u044E\u0449\u0435\u0439 \u043F\u043E\
+        \u043A\u0443\u043F\u043A\u043E\u0439 \u043D\u0435 \u043F\u043E\u0434\u0442\
+        \u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0430.\n"
+      height: 78
+      width: 12
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-about
+    - ROW-coursework-97
+    type: MARKDOWN
+  ROOT_ID:
+    children:
+    - GRID_ID
+    id: ROOT_ID
+    parents: []
+    type: ROOT
+  ROW-active-buyers-ranking:
+    children:
+    - CHART-active-buyers-45
+    id: ROW-active-buyers-ranking
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-activity
+    type: ROW
+  ROW-behavior-frequency-recency:
+    children:
+    - CHART-coursework-21
+    - CHART-coursework-22
+    id: ROW-behavior-frequency-recency
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-activity
+    type: ROW
+  ROW-behavior-rfm-details:
+    children:
+    - CHART-coursework-23
+    - CHART-coursework-24
+    id: ROW-behavior-rfm-details
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-rfm
+    type: ROW
+  ROW-coursework-12:
+    children:
+    - CHART-coursework-5
+    id: ROW-coursework-12
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-dynamics
+    type: ROW
+  ROW-coursework-16:
+    children:
+    - CHART-coursework-10
+    - CHART-coursework-11
+    id: ROW-coursework-16
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-dynamics
+    type: ROW
+  ROW-coursework-22:
+    children:
+    - CHART-coursework-8
+    - CHART-coursework-12
+    id: ROW-coursework-22
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-size
+    type: ROW
+  ROW-coursework-28:
+    children:
+    - CHART-coursework-6
+    - CHART-coursework-13
+    id: ROW-coursework-28
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-payments
+    type: ROW
+  ROW-coursework-31:
+    children:
+    - CHART-coursework-14
+    id: ROW-coursework-31
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-payments
+    type: ROW
+  ROW-coursework-38:
+    children:
+    - CHART-coursework-15
+    - CHART-coursework-16
+    - CHART-coursework-17
+    - CHART-coursework-18
+    - CHART-active-buyers-46
+    id: ROW-coursework-38
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    type: ROW
+  ROW-coursework-43:
+    children:
+    - CHART-coursework-19
+    - CHART-coursework-20
+    id: ROW-coursework-43
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    - TAB-behavior-rfm
+    type: ROW
+  ROW-coursework-5:
+    children:
+    - CHART-coursework-1
+    - CHART-coursework-2
+    - CHART-coursework-3
+    - CHART-coursework-4
+    id: ROW-coursework-5
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    type: ROW
+  ROW-coursework-59:
+    children:
+    - CHART-coursework-25
+    - CHART-coursework-26
+    - CHART-coursework-27
+    - CHART-coursework-28
+    id: ROW-coursework-59
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    type: ROW
+  ROW-coursework-64:
+    children:
+    - CHART-coursework-29
+    - CHART-coursework-30
+    id: ROW-coursework-64
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-categories
+    type: ROW
+  ROW-coursework-67:
+    children:
+    - CHART-coursework-33
+    id: ROW-coursework-67
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-categories
+    type: ROW
+  ROW-coursework-71:
+    children:
+    - CHART-coursework-31
+    - CHART-coursework-32
+    id: ROW-coursework-71
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-brands
+    type: ROW
+  ROW-coursework-74:
+    children:
+    - CHART-coursework-34
+    id: ROW-coursework-74
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    - TAB-products-brands
+    type: ROW
+  ROW-coursework-79:
+    children:
+    - CHART-coursework-35
+    - CHART-coursework-36
+    - CHART-coursework-37
+    - CHART-coursework-38
+    id: ROW-coursework-79
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    type: ROW
+  ROW-coursework-84:
+    children:
+    - CHART-coursework-39
+    - CHART-coursework-40
+    id: ROW-coursework-84
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-customers
+    type: ROW
+  ROW-coursework-92:
+    children:
+    - CHART-coursework-43
+    id: ROW-coursework-92
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-customers
+    type: ROW
+  ROW-coursework-97:
+    children:
+    - MARKDOWN-coursework-98
+    id: ROW-coursework-97
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-about
+    type: ROW
+  ROW-coursework-99:
+    children:
+    - MARKDOWN-coursework-100
+    id: ROW-coursework-99
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-about
+    type: ROW
+  ROW-geo-average-check:
+    children:
+    - CHART-coursework-42
+    id: ROW-geo-average-check
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-average-check
+    type: ROW
+  ROW-geo-shipping:
+    children:
+    - CHART-coursework-41
+    id: ROW-geo-shipping
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    - TAB-geo-shipping
+    type: ROW
+  ROW-range-summary-table:
+    children:
+    - CHART-range-summary-44
+    id: ROW-range-summary-table
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    - TAB-coursework-size
+    type: ROW
+  TAB-behavior-activity:
+    children:
+    - ROW-behavior-frequency-recency
+    - ROW-active-buyers-ranking
+    id: TAB-behavior-activity
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0410\u043A\u0442\u0438\u0432\u043D\u043E\u0441\u0442\u044C"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    type: TAB
+  TAB-behavior-rfm:
+    children:
+    - ROW-coursework-43
+    - ROW-behavior-rfm-details
+    id: TAB-behavior-rfm
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "RFM-\u0430\u043D\u0430\u043B\u0438\u0437"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    - TABS-behavior-sections
+    type: TAB
+  TAB-coursework-about:
+    children:
+    - ROW-coursework-97
+    - ROW-coursework-99
+    id: TAB-coursework-about
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u041E \u0434\u0430\u043D\u043D\u044B\u0445"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    type: TAB
+  TAB-coursework-behavior:
+    children:
+    - ROW-coursework-38
+    - TABS-behavior-sections
+    id: TAB-coursework-behavior
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u041F\u043E\u0432\u0435\u0434\u0435\u043D\u0438\u0435 \u043F\u043E\u043A\
+        \u0443\u043F\u0430\u0442\u0435\u043B\u0435\u0439"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    type: TAB
+  TAB-coursework-dynamics:
+    children:
+    - ROW-coursework-12
+    - ROW-coursework-16
+    id: TAB-coursework-dynamics
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0414\u0438\u043D\u0430\u043C\u0438\u043A\u0430 \u043F\u043E\u043A\u0443\
+        \u043F\u043E\u043A"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    type: TAB
+  TAB-coursework-geography:
+    children:
+    - ROW-coursework-79
+    - TABS-geography-sections
+    id: TAB-coursework-geography
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0413\u0435\u043E\u0433\u0440\u0430\u0444\u0438\u044F \u043F\u043E\u043A\
+        \u0443\u043F\u043E\u043A"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    type: TAB
+  TAB-coursework-overview:
+    children:
+    - ROW-coursework-5
+    - TABS-coursework-overview-sections
+    id: TAB-coursework-overview
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u041E\u0431\u0437\u043E\u0440 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    type: TAB
+  TAB-coursework-payments:
+    children:
+    - ROW-coursework-28
+    - ROW-coursework-31
+    id: TAB-coursework-payments
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0421\u043F\u043E\u0441\u043E\u0431\u044B \u043E\u043F\u043B\u0430\u0442\
+        \u044B"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    type: TAB
+  TAB-coursework-products:
+    children:
+    - ROW-coursework-59
+    - TABS-products-sections
+    id: TAB-coursework-products
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0422\u043E\u0432\u0430\u0440\u044B \u0438 \u043A\u0430\u0442\u0435\u0433\
+        \u043E\u0440\u0438\u0438"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    type: TAB
+  TAB-coursework-size:
+    children:
+    - ROW-coursework-22
+    - ROW-range-summary-table
+    id: TAB-coursework-size
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0421\u0443\u043C\u043C\u0430 \u0438 \u0440\u0430\u0437\u043C\u0435\u0440\
+        \ \u043F\u043E\u043A\u0443\u043F\u043A\u0438"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    - TABS-coursework-overview-sections
+    type: TAB
+  TAB-geo-average-check:
+    children:
+    - ROW-geo-average-check
+    id: TAB-geo-average-check
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    type: TAB
+  TAB-geo-customers:
+    children:
+    - ROW-coursework-84
+    - ROW-coursework-92
+    id: TAB-geo-customers
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0421\u0442\u0440\u0430\u043D\u044B \u043F\u043E\u043A\u0443\u043F\u0430\
+        \u0442\u0435\u043B\u0435\u0439"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    type: TAB
+  TAB-geo-shipping:
+    children:
+    - ROW-geo-shipping
+    id: TAB-geo-shipping
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0421\u0442\u0440\u0430\u043D\u044B \u0434\u043E\u0441\u0442\u0430\u0432\
+        \u043A\u0438"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    - TABS-geography-sections
+    type: TAB
+  TAB-products-brands:
+    children:
+    - ROW-coursework-71
+    - ROW-coursework-74
+    id: TAB-products-brands
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u0422\u043E\u0432\u0430\u0440\u044B \u0438 \u0431\u0440\u0435\u043D\u0434\
+        \u044B"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    type: TAB
+  TAB-products-categories:
+    children:
+    - ROW-coursework-64
+    - ROW-coursework-67
+    id: TAB-products-categories
+    meta:
+      defaultText: Tab title
+      placeholder: Tab title
+      text: "\u041A\u0430\u0442\u0435\u0433\u043E\u0440\u0438\u0438"
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    - TABS-products-sections
+    type: TAB
+  TABS-behavior-sections:
+    children:
+    - TAB-behavior-activity
+    - TAB-behavior-rfm
+    id: TABS-behavior-sections
+    meta: {}
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-behavior
+    type: TABS
+  TABS-coursework-main:
+    children:
+    - TAB-coursework-overview
+    - TAB-coursework-behavior
+    - TAB-coursework-products
+    - TAB-coursework-geography
+    - TAB-coursework-about
+    id: TABS-coursework-main
+    meta: {}
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    type: TABS
+  TABS-coursework-overview-sections:
+    children:
+    - TAB-coursework-dynamics
+    - TAB-coursework-size
+    - TAB-coursework-payments
+    id: TABS-coursework-overview-sections
+    meta: {}
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-overview
+    type: TABS
+  TABS-geography-sections:
+    children:
+    - TAB-geo-customers
+    - TAB-geo-shipping
+    - TAB-geo-average-check
+    id: TABS-geography-sections
+    meta: {}
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-geography
+    type: TABS
+  TABS-products-sections:
+    children:
+    - TAB-products-categories
+    - TAB-products-brands
+    id: TABS-products-sections
+    meta: {}
+    parents:
+    - ROOT_ID
+    - GRID_ID
+    - TABS-coursework-main
+    - TAB-coursework-products
+    type: TABS
+metadata:
+  chart_configuration:
+    '5':
+      id: 5
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '6':
+      id: 6
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '8':
+      id: 8
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '10':
+      id: 10
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '11':
+      id: 11
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '12':
+      id: 12
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '13':
+      id: 13
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '14':
+      id: 14
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '19':
+      id: 19
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '20':
+      id: 20
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '21':
+      id: 21
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '22':
+      id: 22
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '24':
+      id: 24
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '29':
+      id: 29
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '30':
+      id: 30
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '31':
+      id: 31
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '32':
+      id: 32
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '33':
+      id: 33
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '34':
+      id: 34
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '39':
+      id: 39
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '40':
+      id: 40
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 41
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '41':
+      id: 41
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 42
+        - 43
+        - 44
+        - 45
+        - 46
+    '42':
+      id: 42
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 43
+        - 44
+        - 45
+        - 46
+    '43':
+      id: 43
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 44
+        - 45
+        - 46
+    '44':
+      id: 44
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 45
+        - 46
+    '45':
+      id: 45
+      crossFilters:
+        scope: global
+        chartsInScope:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 8
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        - 19
+        - 20
+        - 21
+        - 22
+        - 23
+        - 24
+        - 25
+        - 26
+        - 27
+        - 28
+        - 29
+        - 30
+        - 31
+        - 32
+        - 33
+        - 34
+        - 35
+        - 36
+        - 37
+        - 38
+        - 39
+        - 40
+        - 41
+        - 42
+        - 43
+        - 44
+        - 46
+  global_chart_configuration:
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded: []
+    chartsInScope:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 8
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    - 31
+    - 32
+    - 33
+    - 34
+    - 35
+    - 36
+    - 37
+    - 38
+    - 39
+    - 40
+    - 41
+    - 42
+    - 43
+    - 44
+    - 45
+    - 46
+  native_filter_configuration:
+  - id: NATIVE_FILTER-coursework-period
+    name: "\u041F\u0435\u0440\u0438\u043E\u0434 \u043F\u043E\u043A\u0443\u043F\u043E\
+      \u043A"
+    filterType: filter_select
+    description: "\u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434 \u0438\
+      \u043B\u0438 \u043A\u0430\u043B\u0435\u043D\u0434\u0430\u0440\u043D\u044B\u0439\
+      \ \u0433\u043E\u0434. \u041D\u0435 \u0434\u0435\u0439\u0441\u0442\u0432\u0443\
+      \u0435\u0442 \u043D\u0430 \u0441\u043D\u0438\u043C\u043E\u043A RFM."
+    targets:
+    - column:
+        name: period
+      datasetUuid: 9b759c90-db01-40f1-874d-4d8dfc2a5fb0
+    - column:
+        name: period
+      datasetUuid: a1bfe5be-a84b-474e-9a1b-4100308ce634
+    - column:
+        name: period
+      datasetUuid: 18f251fc-ac72-47a9-8d06-2948f394846d
+    - column:
+        name: period
+      datasetUuid: f14050e7-37e7-47bc-aa4a-6f7bc109a1cf
+    - column:
+        name: period
+      datasetUuid: 19f7b985-5b61-4538-bbf7-48daa56be150
+    - column:
+        name: period
+      datasetUuid: 5586f05c-27c1-41b6-8038-f8df47b34da9
+    - column:
+        name: period
+      datasetUuid: 0dab1dc1-4ae3-4915-854c-cefce972fb0e
+    - column:
+        name: period
+      datasetUuid: fd9c0d1d-aadd-4d58-ae21-1844deca05f2
+    - column:
+        name: period
+      datasetUuid: d0e7a7e8-0569-4944-a85b-f3e09f3d8af2
+    - column:
+        name: period
+      datasetUuid: d5f3ebd8-e548-4e43-9ee1-cd98f6b678cb
+    - column:
+        name: period
+      datasetUuid: 5af7ae87-7b71-47b2-8186-725c05f4057b
+    - column:
+        name: period
+      datasetUuid: 709b053c-536c-4f95-ab50-ab1172e6be0c
+    - column:
+        name: period
+      datasetUuid: aad56ab6-6c49-4b1a-ac24-1db37056d694
+    defaultDataMask:
+      extraFormData:
+        filters:
+        - col: period
+          op: IN
+          val:
+          - "\u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434"
+      filterState:
+        label: "\u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434"
+        value:
+        - "\u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434"
+      ownState: {}
+    controlValues:
+      enableEmptyFilter: false
+      defaultToFirstItem: false
+      multiSelect: false
+      searchAllOptions: false
+      inverseSelection: false
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - ROOT_ID
+      excluded:
+      - 15
+      - 16
+      - 17
+      - 18
+      - 19
+      - 20
+      - 21
+      - 22
+      - 23
+      - 24
+      - 45
+      - 46
+    type: NATIVE_FILTER
+    chartsInScope:
+    - 5
+    - 2
+    - 8
+    - 6
+    - 44
+    - 11
+    - 13
+    - 29
+    - 12
+    - 26
+    - 32
+    - 31
+    - 30
+    - 33
+    - 36
+    - 34
+    - 40
+    - 41
+    - 42
+    - 14
+    - 10
+    - 39
+    - 43
+    - 1
+    - 3
+    - 4
+    - 25
+    - 27
+    - 28
+    - 35
+    - 37
+    - 38
+    tabsInScope:
+    - TAB-coursework-overview
+    - TAB-coursework-dynamics
+    - TAB-coursework-size
+    - TAB-coursework-payments
+    - TAB-coursework-products
+    - TAB-products-categories
+    - TAB-products-brands
+    - TAB-coursework-geography
+    - TAB-geo-customers
+    - TAB-geo-shipping
+    - TAB-geo-average-check
+  chart_customization_config: []
+  color_scheme: ''
+  refresh_frequency: 0
+  expanded_slices: {}
+  label_colors:
+    "\u041F\u043E\u043A\u0443\u043F\u043A\u0438": '#515EB8'
+    "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438": '#28C795'
+    "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A": '#C263B2'
+    "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\u043A\u0443\u043F\u043E\u043A": '#515EB8'
+    Credit Card: '#515EB8'
+    PayPal: '#28C795'
+    Cash: '#C263B2'
+    Bank Transfer: '#A1A9D8'
+    "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A": '#C263B2'
+    "\u0418\u0437\u043C\u0435\u043D\u0435\u043D\u0438\u0435 \u043A \u043F\u0440\u043E\u0448\u043B\u043E\u043C\u0443 \u043A\u0432\u0430\u0440\u0442\u0430\u043B\u0443, %": '#C263B2'
+    "\u041F\u043E\u043A\u0443\u043F\u043E\u043A \u0432 \u0441\u0440\u0435\u0434\u043D\u0435\u043C \u0437\u0430 \u0434\u0435\u043D\u044C": '#515EB8'
+    "\u0415\u0434\u0438\u043D\u0438\u0446 \u0442\u043E\u0432\u0430\u0440\u0430": '#515EB8'
+    Clothing: '#515EB8'
+    Books: '#28C795'
+    Electronics: '#C263B2'
+    Beauty: '#A1A9D8'
+    Toys: '#87DFC2'
+    Home: '#DAA0CF'
+    "\u041D\u0435\u0434\u0430\u0432\u043D\u0438\u0435, \u0432\u044B\u0441\u043E\u043A\u0430\u044F \u0447\u0430\u0441\u0442\u043E\u0442\u0430 \u0438 \u0441\u0443\u043C\u043C\u0430": '#515EB8'
+    "\u0421\u0440\u0435\u0434\u043D\u044F\u044F \u0434\u0430\u0432\u043D\u043E\u0441\u0442\u044C \u043F\u043E\u043A\u0443\u043F\u043A\u0438": '#28C795'
+    "\u0414\u0440\u0443\u0433\u0438\u0435 \u043D\u0435\u0434\u0430\u0432\u043D\u0438\u0435 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438": '#C263B2'
+    "\u0414\u0430\u0432\u043D\u0438\u0435, \u0432\u044B\u0441\u043E\u043A\u0430\u044F \u0447\u0430\u0441\u0442\u043E\u0442\u0430 \u0438\u043B\u0438 \u0441\u0443\u043C\u043C\u0430": '#A1A9D8'
+    "\u0414\u0440\u0443\u0433\u0438\u0435 \u0434\u0430\u0432\u043D\u0438\u0435 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438": '#87DFC2'
+  timed_refresh_immune_slices: []
+  cross_filters_enabled: false
+  default_filters: '{}'
+  show_chart_timestamps: false
+  color_scheme_domain: []
+  shared_label_colors:
+  - Beauty
+  - Books
+  - Clothing
+  - Electronics
+  - Home
+  - Toys
+  - "\u0415\u0434\u0438\u043D\u0438\u0446 \u0442\u043E\u0432\u0430\u0440\u0430"
+  - "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\u043A\
+    \u0443\u043F\u043E\u043A"
+  - "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438"
+  - "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A"
+  - "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+  map_label_colors: {}
+theme_uuid: null
+version: 1.0.0

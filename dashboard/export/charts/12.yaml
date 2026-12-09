@@ -1,0 +1,200 @@
+slice_name: "\u0420\u0430\u0437\u043C\u0435\u0440 \u043A\u043E\u0440\u0437\u0438\u043D\
+  \u044B \u0438 \u0441\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: mixed_timeseries
+params:
+  datasource: 13__table
+  viz_type: mixed_timeseries
+  slice_id: 12
+  cache_timeout: 3600
+  matrixify_enable: false
+  matrixify_mode_columns: disabled
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_all_sort_by_columns: a_to_z
+  matrixify_topn_order_columns: true
+  matrixify_show_column_headers: true
+  matrixify_fit_columns_dynamically: true
+  matrixify_mode_rows: disabled
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_all_sort_by_rows: a_to_z
+  matrixify_topn_order_rows: true
+  matrixify_show_row_labels: true
+  matrixify_row_height: 300
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: basket_range
+  metrics:
+  - aggregate: null
+    column: null
+    expressionType: SQL
+    hasCustomLabel: true
+    label: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\
+      \u043A\u0443\u043F\u043E\u043A"
+    optionName: metric_9a0dae14d988
+    sqlExpression: SUM(purchases)
+  groupby: []
+  adhoc_filters: []
+  order_desc: false
+  row_limit: 1000
+  truncate_metric: true
+  comparison_type: values
+  metrics_b:
+  - expressionType: SQL
+    sqlExpression: SUM(purchase_amount)/NULLIF(SUM(purchases),0)
+    column: null
+    aggregate: null
+    datasourceWarning: false
+    hasCustomLabel: true
+    label: "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A"
+    optionName: metric_2f90bdad2b2f
+  groupby_b: []
+  adhoc_filters_b: []
+  order_desc_b: false
+  row_limit_b: 1000
+  truncate_metric_b: true
+  comparison_type_b: values
+  annotation_layers: []
+  x_axis_title: "\u0422\u043E\u0432\u0430\u0440\u043E\u0432 \u0432 \u043A\u043E\u0440\
+    \u0437\u0438\u043D\u0435"
+  x_axis_title_margin: 50
+  y_axis_title: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\
+    \u043E\u043A\u0443\u043F\u043E\u043A"
+  y_axis_title_margin: 50
+  y_axis_title_position: Left
+  color_scheme: supersetColors
+  seriesType: bar
+  stack: false
+  area: false
+  show_value: true
+  opacity: 1
+  markerEnabled: false
+  markerSize: 6
+  yAxisIndex: 0
+  sort_series_type: name
+  sort_series_ascending: true
+  seriesTypeB: line
+  stackB: false
+  areaB: false
+  show_valueB: false
+  opacityB: 1
+  markerEnabledB: true
+  markerSizeB: 6
+  yAxisIndexB: 1
+  sort_series_typeB: name
+  sort_series_ascendingB: true
+  zoomable: false
+  minorTicks: false
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  x_axis_time_format: smart_date
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  show_query_identifiers: false
+  rich_tooltip: true
+  showTooltipTotal: true
+  showTooltipPercentage: false
+  tooltipSortByMetric: false
+  tooltipTimeFormat: smart_date
+  minorSplitLine: false
+  truncateXAxis: false
+  truncateYAxis: false
+  y_axis_bounds:
+  - 0
+  - null
+  y_axis_format: SMART_NUMBER
+  logAxis: false
+  y_axis_bounds_secondary:
+  - null
+  - null
+  y_axis_format_secondary: ',.0f'
+  yAxisTitleSecondary: ''
+  logAxisSecondary: false
+  echart_options: '{}'
+  extra_form_data: {}
+  dashboards:
+  - 1
+query_context: "{\"datasource\":{\"id\":13,\"type\":\"table\"},\"force\":false,\"\
+  queries\":[{\"filters\":[],\"extras\":{\"having\":\"\",\"where\":\"\"},\"applied_time_extras\"\
+  :{},\"columns\":[{\"columnType\":\"BASE_AXIS\",\"sqlExpression\":\"basket_range\"\
+  ,\"label\":\"basket_range\",\"expressionType\":\"SQL\",\"isColumnReference\":true}],\"\
+  metrics\":[{\"aggregate\":null,\"column\":null,\"expressionType\":\"SQL\",\"hasCustomLabel\"\
+  :true,\"label\":\"\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\
+  \u043E\u043A\u0443\u043F\u043E\u043A\",\"optionName\":\"metric_9a0dae14d988\",\"\
+  sqlExpression\":\"SUM(purchases)\"}],\"annotation_layers\":[],\"row_limit\":1000,\"\
+  series_columns\":[],\"series_limit\":0,\"group_others_when_limit_reached\":false,\"\
+  url_params\":{},\"custom_params\":{},\"custom_form_data\":{},\"time_offsets\":[],\"\
+  post_processing\":[{\"operation\":\"pivot\",\"options\":{\"index\":[\"basket_range\"\
+  ],\"columns\":[],\"aggregates\":{\"\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\
+  \u0432\u043E \u043F\u043E\u043A\u0443\u043F\u043E\u043A\":{\"operator\":\"mean\"\
+  }},\"drop_missing_columns\":true}},{\"operation\":\"flatten\"}],\"orderby\":[[{\"\
+  aggregate\":null,\"column\":null,\"expressionType\":\"SQL\",\"hasCustomLabel\":true,\"\
+  label\":\"\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\
+  \u043A\u0443\u043F\u043E\u043A\",\"optionName\":\"metric_9a0dae14d988\",\"sqlExpression\"\
+  :\"SUM(purchases)\"},true]]},{\"filters\":[],\"extras\":{\"having\":\"\",\"where\"\
+  :\"\"},\"applied_time_extras\":{},\"columns\":[{\"columnType\":\"BASE_AXIS\",\"\
+  sqlExpression\":\"basket_range\",\"label\":\"basket_range\",\"expressionType\":\"\
+  SQL\",\"isColumnReference\":true}],\"metrics\":[{\"expressionType\":\"SQL\",\"sqlExpression\"\
+  :\"SUM(purchase_amount)/NULLIF(SUM(purchases),0)\",\"column\":null,\"aggregate\"\
+  :null,\"datasourceWarning\":false,\"hasCustomLabel\":true,\"label\":\"\u0421\u0440\
+  \u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A\",\"optionName\":\"metric_2f90bdad2b2f\"\
+  }],\"annotation_layers\":[],\"row_limit\":1000,\"series_columns\":[],\"series_limit\"\
+  :0,\"group_others_when_limit_reached\":false,\"url_params\":{},\"custom_params\"\
+  :{},\"custom_form_data\":{},\"time_offsets\":[],\"post_processing\":[{\"operation\"\
+  :\"pivot\",\"options\":{\"index\":[\"basket_range\"],\"columns\":[],\"aggregates\"\
+  :{\"\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A\":{\"operator\"\
+  :\"mean\"}},\"drop_missing_columns\":true}},{\"operation\":\"flatten\"}],\"orderby\"\
+  :[[{\"expressionType\":\"SQL\",\"sqlExpression\":\"SUM(purchase_amount)/NULLIF(SUM(purchases),0)\"\
+  ,\"column\":null,\"aggregate\":null,\"datasourceWarning\":false,\"hasCustomLabel\"\
+  :true,\"label\":\"\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A\"\
+  ,\"optionName\":\"metric_2f90bdad2b2f\"},true]]}],\"form_data\":{\"datasource\"\
+  :\"13__table\",\"viz_type\":\"mixed_timeseries\",\"slice_id\":12,\"cache_timeout\"\
+  :3600,\"matrixify_enable\":false,\"matrixify_mode_columns\":\"disabled\",\"matrixify_dimension_selection_mode_columns\"\
+  :\"members\",\"matrixify_dimension_columns\":{\"dimension\":\"\",\"values\":[]},\"\
+  matrixify_topn_value_columns\":10,\"matrixify_all_sort_by_columns\":\"a_to_z\",\"\
+  matrixify_topn_order_columns\":true,\"matrixify_show_column_headers\":true,\"matrixify_fit_columns_dynamically\"\
+  :true,\"matrixify_mode_rows\":\"disabled\",\"matrixify_dimension_selection_mode_rows\"\
+  :\"members\",\"matrixify_dimension_rows\":{\"dimension\":\"\",\"values\":[]},\"\
+  matrixify_topn_value_rows\":10,\"matrixify_all_sort_by_rows\":\"a_to_z\",\"matrixify_topn_order_rows\"\
+  :true,\"matrixify_show_row_labels\":true,\"matrixify_row_height\":300,\"matrixify_charts_per_row\"\
+  :4,\"matrixify_cell_title_template\":\"\",\"x_axis\":\"basket_range\",\"metrics\"\
+  :[{\"aggregate\":null,\"column\":null,\"expressionType\":\"SQL\",\"hasCustomLabel\"\
+  :true,\"label\":\"\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\
+  \u043E\u043A\u0443\u043F\u043E\u043A\",\"optionName\":\"metric_9a0dae14d988\",\"\
+  sqlExpression\":\"SUM(purchases)\"}],\"groupby\":[],\"adhoc_filters\":[],\"order_desc\"\
+  :false,\"row_limit\":1000,\"truncate_metric\":true,\"comparison_type\":\"values\"\
+  ,\"annotation_layers\":[],\"x_axis_title\":\"\u0422\u043E\u0432\u0430\u0440\u043E\
+  \u0432 \u0432 \u043A\u043E\u0440\u0437\u0438\u043D\u0435\",\"x_axis_title_margin\"\
+  :50,\"y_axis_title\":\"\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E\
+  \ \u043F\u043E\u043A\u0443\u043F\u043E\u043A\",\"y_axis_title_margin\":50,\"y_axis_title_position\"\
+  :\"Left\",\"color_scheme\":\"supersetColors\",\"seriesType\":\"bar\",\"stack\":false,\"\
+  area\":false,\"show_value\":true,\"opacity\":1,\"markerEnabled\":false,\"markerSize\"\
+  :6,\"yAxisIndex\":0,\"sort_series_type\":\"name\",\"sort_series_ascending\":true,\"\
+  seriesTypeB\":\"line\",\"stackB\":false,\"areaB\":false,\"show_valueB\":false,\"\
+  opacityB\":1,\"markerEnabledB\":true,\"markerSizeB\":6,\"yAxisIndexB\":1,\"sort_series_typeB\"\
+  :\"name\",\"sort_series_ascendingB\":true,\"zoomable\":false,\"minorTicks\":false,\"\
+  show_legend\":true,\"legendType\":\"scroll\",\"legendOrientation\":\"bottom\",\"\
+  x_axis_time_format\":\"smart_date\",\"xAxisLabelRotation\":0,\"xAxisLabelInterval\"\
+  :\"auto\",\"show_query_identifiers\":false,\"rich_tooltip\":true,\"showTooltipTotal\"\
+  :true,\"showTooltipPercentage\":false,\"tooltipSortByMetric\":false,\"tooltipTimeFormat\"\
+  :\"smart_date\",\"minorSplitLine\":false,\"truncateXAxis\":false,\"truncateYAxis\"\
+  :false,\"y_axis_bounds\":[0,null],\"y_axis_format\":\"SMART_NUMBER\",\"logAxis\"\
+  :false,\"y_axis_bounds_secondary\":[null,null],\"y_axis_format_secondary\":\",.0f\"\
+  ,\"yAxisTitleSecondary\":\"\",\"logAxisSecondary\":false,\"echart_options\":\"{}\"\
+  ,\"extra_form_data\":{},\"dashboards\":[1],\"force\":false,\"result_format\":\"\
+  json\",\"result_type\":\"full\"},\"result_format\":\"json\",\"result_type\":\"full\"\
+  }"
+cache_timeout: 3600
+uuid: 666ccd7b-c0e7-4460-944d-183f0f4a36c8
+version: 1.0.0
+dataset_uuid: 0dab1dc1-4ae3-4915-854c-cefce972fb0e

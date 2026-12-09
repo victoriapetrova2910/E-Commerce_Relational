@@ -1,0 +1,40 @@
+name: ecommerce-coursework
+
+services:
+  postgres:
+    image: postgres:16-bookworm
+    shm_size: "1gb"
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  superset:
+    build:
+      context: ./superset
+    environment:
+      SUPERSET_SECRET_KEY: ${SUPERSET_SECRET_KEY}
+      SUPERSET_META_DB: ${SUPERSET_META_DB}
+      SUPERSET_META_USER: ${SUPERSET_META_USER}
+      SUPERSET_META_PASSWORD: ${SUPERSET_META_PASSWORD}
+      GUNICORN_TIMEOUT: "300"
+    ports:
+      - "127.0.0.1:8088:8088"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:

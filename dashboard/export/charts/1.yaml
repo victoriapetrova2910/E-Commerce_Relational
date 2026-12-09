@@ -1,0 +1,86 @@
+slice_name: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\
+  \u043A\u0443\u043F\u043E\u043A"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  matrixify_enable: false
+  adhoc_filters: []
+  row_limit: 1000
+  color_scheme: supersetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  rich_tooltip: true
+  y_axis_format: SMART_NUMBER
+  x_axis_time_format: smart_date
+  x_axis_title_margin: 28
+  y_axis_title_margin: 38
+  y_axis_title_position: Left
+  minorSplitLine: false
+  truncateYAxis: false
+  truncateXAxis: true
+  logAxis: false
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  zoomable: false
+  extra_form_data: {}
+  time_range: No filter
+  time_grain_sqla: P1D
+  echart_options: '{}'
+  annotation_layers: []
+  dashboards:
+  - 1
+  metric:
+    expressionType: SQL
+    sqlExpression: SUM(purchases)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\
+      \u043A\u0443\u043F\u043E\u043A"
+    optionName: metric_9a0dae14d988
+  header_font_size: 0.65
+  subtitle_font_size: 0.15
+  subheader: ''
+  show_metric_name: false
+  time_format: smart_date
+  conditional_formatting: []
+  datasource: 7__table
+  viz_type: big_number_total
+  slice_id: 1
+query_context: "{\"datasource\": {\"id\": 7, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [{\"col\": \"period\", \"op\": \"IN\", \"val\": [\"\
+  \u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434\"]}], \"extras\":\
+  \ {\"time_grain_sqla\": \"P1D\", \"having\": \"\", \"where\": \"\"}, \"columns\"\
+  : [], \"metrics\": [{\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(purchases)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\u043A\u0443\
+  \u043F\u043E\u043A\", \"optionName\": \"metric_9a0dae14d988\"}], \"row_limit\":\
+  \ 1000, \"orderby\": [[{\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(purchases)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\u043A\u0443\
+  \u043F\u043E\u043A\", \"optionName\": \"metric_9a0dae14d988\"}, false]], \"annotation_layers\"\
+  : [], \"series_columns\": [], \"series_limit\": 0, \"post_processing\": []}], \"\
+  form_data\": {\"matrixify_enable\": false, \"adhoc_filters\": [], \"row_limit\"\
+  : 1000, \"color_scheme\": \"supersetColors\", \"show_legend\": true, \"legendType\"\
+  : \"scroll\", \"legendOrientation\": \"bottom\", \"rich_tooltip\": true, \"y_axis_format\"\
+  : \"SMART_NUMBER\", \"x_axis_time_format\": \"smart_date\", \"x_axis_title_margin\"\
+  : 28, \"y_axis_title_margin\": 38, \"y_axis_title_position\": \"Left\", \"minorSplitLine\"\
+  : false, \"truncateYAxis\": false, \"truncateXAxis\": true, \"logAxis\": false,\
+  \ \"xAxisLabelRotation\": 0, \"xAxisLabelInterval\": \"auto\", \"zoomable\": false,\
+  \ \"extra_form_data\": {}, \"time_range\": \"No filter\", \"time_grain_sqla\": \"\
+  P1D\", \"echart_options\": \"{}\", \"annotation_layers\": [], \"dashboards\": [1],\
+  \ \"metric\": {\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(purchases)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\u043A\u0443\
+  \u043F\u043E\u043A\", \"optionName\": \"metric_9a0dae14d988\"}, \"header_font_size\"\
+  : 0.65, \"subtitle_font_size\": 0.15, \"subheader\": \"\", \"show_metric_name\"\
+  : false, \"time_format\": \"smart_date\", \"conditional_formatting\": [], \"datasource\"\
+  : \"7__table\", \"viz_type\": \"big_number_total\", \"slice_id\": 1}, \"result_format\"\
+  : \"json\", \"result_type\": \"full\"}"
+cache_timeout: 3600
+uuid: c3a35e53-2337-47cd-9a27-ed7810fc1d2b
+version: 1.0.0
+dataset_uuid: 9b759c90-db01-40f1-874d-4d8dfc2a5fb0

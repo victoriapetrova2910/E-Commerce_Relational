@@ -1,0 +1,151 @@
+slice_name: "\u0414\u0430\u0432\u043D\u043E\u0441\u0442\u044C \u043F\u043E\u0441\u043B\
+  \u0435\u0434\u043D\u0435\u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0438"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 17__table
+  viz_type: echarts_timeseries_bar
+  slice_id: 22
+  cache_timeout: 3600
+  matrixify_enable: false
+  matrixify_mode_columns: disabled
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_all_sort_by_columns: a_to_z
+  matrixify_topn_order_columns: true
+  matrixify_show_column_headers: true
+  matrixify_fit_columns_dynamically: true
+  matrixify_mode_rows: disabled
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_all_sort_by_rows: a_to_z
+  matrixify_topn_order_rows: true
+  matrixify_show_row_labels: true
+  matrixify_row_height: 300
+  matrixify_charts_per_row: 4
+  matrixify_cell_title_template: ''
+  x_axis: recency_group
+  xAxisForceCategorical: false
+  x_axis_sort_asc: true
+  metrics:
+  - aggregate: null
+    column: null
+    expressionType: SQL
+    hasCustomLabel: true
+    label: "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438"
+    optionName: metric_3f1941efdf1e
+    sqlExpression: SUM(buyers)
+  groupby: []
+  adhoc_filters: []
+  group_others_when_limit_reached: false
+  timeseries_limit_metric: null
+  row_limit: 100
+  truncate_metric: true
+  show_empty_columns: true
+  comparison_type: values
+  annotation_layers: []
+  forecastEnabled: false
+  forecastPeriods: 10
+  forecastInterval: 0.8
+  orientation: vertical
+  x_axis_title: "\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u044F\u044F \u043F\u043E\
+    \u043A\u0443\u043F\u043A\u0430"
+  x_axis_title_margin: 50
+  y_axis_title: "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438"
+  y_axis_title_margin: 50
+  y_axis_title_position: Left
+  sort_series_type: sum
+  sort_series_ascending: true
+  color_scheme: supersetColors
+  time_shift_color: true
+  show_value: true
+  stack: null
+  only_total: true
+  percentage_threshold: 0
+  color_by_primary_axis: false
+  minorTicks: false
+  zoomable: false
+  show_legend: false
+  x_axis_time_format: smart_date
+  x_axis_number_format: ~g
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  y_axis_format: SMART_NUMBER
+  logAxis: false
+  minorSplitLine: false
+  truncateYAxis: false
+  y_axis_bounds:
+  - null
+  - null
+  truncateXAxis: true
+  force_max_interval: false
+  rich_tooltip: true
+  showTooltipTotal: false
+  showTooltipPercentage: false
+  tooltipSortByMetric: false
+  tooltipTimeFormat: smart_date
+  echart_options: '{}'
+  extra_form_data: {}
+  dashboards:
+  - 1
+query_context: "{\"datasource\":{\"id\":17,\"type\":\"table\"},\"force\":false,\"\
+  queries\":[{\"filters\":[],\"extras\":{\"having\":\"\",\"where\":\"\"},\"applied_time_extras\"\
+  :{},\"columns\":[{\"columnType\":\"BASE_AXIS\",\"sqlExpression\":\"recency_group\"\
+  ,\"label\":\"recency_group\",\"expressionType\":\"SQL\",\"isColumnReference\":true}],\"\
+  metrics\":[{\"aggregate\":null,\"column\":null,\"expressionType\":\"SQL\",\"hasCustomLabel\"\
+  :true,\"label\":\"\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438\"\
+  ,\"optionName\":\"metric_3f1941efdf1e\",\"sqlExpression\":\"SUM(buyers)\"}],\"orderby\"\
+  :[[{\"aggregate\":null,\"column\":null,\"expressionType\":\"SQL\",\"hasCustomLabel\"\
+  :true,\"label\":\"\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438\"\
+  ,\"optionName\":\"metric_3f1941efdf1e\",\"sqlExpression\":\"SUM(buyers)\"},false]],\"\
+  annotation_layers\":[],\"row_limit\":100,\"series_columns\":[],\"series_limit\"\
+  :0,\"group_others_when_limit_reached\":false,\"order_desc\":true,\"url_params\"\
+  :{},\"custom_params\":{},\"custom_form_data\":{},\"time_offsets\":[],\"post_processing\"\
+  :[{\"operation\":\"pivot\",\"options\":{\"index\":[\"recency_group\"],\"columns\"\
+  :[],\"aggregates\":{\"\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438\
+  \":{\"operator\":\"mean\"}},\"drop_missing_columns\":false}},{\"operation\":\"flatten\"\
+  }]}],\"form_data\":{\"datasource\":\"17__table\",\"viz_type\":\"echarts_timeseries_bar\"\
+  ,\"slice_id\":22,\"cache_timeout\":3600,\"matrixify_enable\":false,\"matrixify_mode_columns\"\
+  :\"disabled\",\"matrixify_dimension_selection_mode_columns\":\"members\",\"matrixify_dimension_columns\"\
+  :{\"dimension\":\"\",\"values\":[]},\"matrixify_topn_value_columns\":10,\"matrixify_all_sort_by_columns\"\
+  :\"a_to_z\",\"matrixify_topn_order_columns\":true,\"matrixify_show_column_headers\"\
+  :true,\"matrixify_fit_columns_dynamically\":true,\"matrixify_mode_rows\":\"disabled\"\
+  ,\"matrixify_dimension_selection_mode_rows\":\"members\",\"matrixify_dimension_rows\"\
+  :{\"dimension\":\"\",\"values\":[]},\"matrixify_topn_value_rows\":10,\"matrixify_all_sort_by_rows\"\
+  :\"a_to_z\",\"matrixify_topn_order_rows\":true,\"matrixify_show_row_labels\":true,\"\
+  matrixify_row_height\":300,\"matrixify_charts_per_row\":4,\"matrixify_cell_title_template\"\
+  :\"\",\"x_axis\":\"recency_group\",\"xAxisForceCategorical\":false,\"x_axis_sort_asc\"\
+  :true,\"metrics\":[{\"aggregate\":null,\"column\":null,\"expressionType\":\"SQL\"\
+  ,\"hasCustomLabel\":true,\"label\":\"\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\
+  \u043B\u0438\",\"optionName\":\"metric_3f1941efdf1e\",\"sqlExpression\":\"SUM(buyers)\"\
+  }],\"groupby\":[],\"adhoc_filters\":[],\"group_others_when_limit_reached\":false,\"\
+  timeseries_limit_metric\":null,\"row_limit\":100,\"truncate_metric\":true,\"show_empty_columns\"\
+  :true,\"comparison_type\":\"values\",\"annotation_layers\":[],\"forecastEnabled\"\
+  :false,\"forecastPeriods\":10,\"forecastInterval\":0.8,\"orientation\":\"vertical\"\
+  ,\"x_axis_title\":\"\u041F\u043E\u0441\u043B\u0435\u0434\u043D\u044F\u044F \u043F\
+  \u043E\u043A\u0443\u043F\u043A\u0430\",\"x_axis_title_margin\":50,\"y_axis_title\"\
+  :\"\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438\",\"y_axis_title_margin\"\
+  :50,\"y_axis_title_position\":\"Left\",\"sort_series_type\":\"sum\",\"sort_series_ascending\"\
+  :true,\"color_scheme\":\"supersetColors\",\"time_shift_color\":true,\"show_value\"\
+  :true,\"stack\":null,\"only_total\":true,\"percentage_threshold\":0,\"color_by_primary_axis\"\
+  :false,\"minorTicks\":false,\"zoomable\":false,\"show_legend\":false,\"x_axis_time_format\"\
+  :\"smart_date\",\"x_axis_number_format\":\"~g\",\"xAxisLabelRotation\":0,\"xAxisLabelInterval\"\
+  :\"auto\",\"y_axis_format\":\"SMART_NUMBER\",\"logAxis\":false,\"minorSplitLine\"\
+  :false,\"truncateYAxis\":false,\"y_axis_bounds\":[null,null],\"truncateXAxis\":true,\"\
+  force_max_interval\":false,\"rich_tooltip\":true,\"showTooltipTotal\":false,\"showTooltipPercentage\"\
+  :false,\"tooltipSortByMetric\":false,\"tooltipTimeFormat\":\"smart_date\",\"echart_options\"\
+  :\"{}\",\"extra_form_data\":{},\"dashboards\":[1],\"force\":false,\"result_format\"\
+  :\"json\",\"result_type\":\"full\"},\"result_format\":\"json\",\"result_type\":\"\
+  full\"}"
+cache_timeout: 3600
+uuid: 6de50cd2-a284-4be7-9225-dc4dfc471a12
+version: 1.0.0
+dataset_uuid: 6fa68a50-0844-430b-89d5-cda426087645

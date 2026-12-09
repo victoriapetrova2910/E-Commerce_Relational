@@ -1,0 +1,7 @@
+﻿table,column,min,max,negative_count,zero_count
+products,price,5.02,499.97,0,0
+products,stock_quantity,0.0,1000.0,0,18
+orders,total_amount,0.0,16352.79,0,655925
+order_items,quantity,1.0,5.0,0,0
+order_items,unit_price,5.02,499.97,0,0
+product_reviews,rating,1.0,5.0,0,0

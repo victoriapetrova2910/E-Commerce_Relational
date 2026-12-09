@@ -1,0 +1,229 @@
+table_name: dash_country
+main_dttm_col: null
+currency_code_column: null
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: mart
+sql: null
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 5af7ae87-7b71-47b2-8186-725c05f4057b
+metrics:
+- metric_name: count
+  verbose_name: COUNT(*)
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+columns:
+- column_name: country_iso3
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: VARCHAR
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: CASE WHEN country='Afghanistan' THEN 'AFG' WHEN country='Albania' THEN
+    'ALB' WHEN country='Algeria' THEN 'DZA' WHEN country='American Samoa' THEN 'ASM'
+    WHEN country='Andorra' THEN 'AND' WHEN country='Angola' THEN 'AGO' WHEN country='Anguilla'
+    THEN 'AIA' WHEN country='Antarctica (the territory South of 60 deg S)' THEN 'ATA'
+    WHEN country='Antigua and Barbuda' THEN 'ATG' WHEN country='Argentina' THEN 'ARG'
+    WHEN country='Armenia' THEN 'ARM' WHEN country='Aruba' THEN 'ABW' WHEN country='Australia'
+    THEN 'AUS' WHEN country='Austria' THEN 'AUT' WHEN country='Azerbaijan' THEN 'AZE'
+    WHEN country='Bahamas' THEN 'BHS' WHEN country='Bahrain' THEN 'BHR' WHEN country='Bangladesh'
+    THEN 'BGD' WHEN country='Barbados' THEN 'BRB' WHEN country='Belarus' THEN 'BLR'
+    WHEN country='Belgium' THEN 'BEL' WHEN country='Belize' THEN 'BLZ' WHEN country='Benin'
+    THEN 'BEN' WHEN country='Bermuda' THEN 'BMU' WHEN country='Bhutan' THEN 'BTN'
+    WHEN country='Bolivia' THEN 'BOL' WHEN country='Bosnia and Herzegovina' THEN 'BIH'
+    WHEN country='Botswana' THEN 'BWA' WHEN country='Bouvet Island (Bouvetoya)' THEN
+    'BVT' WHEN country='Brazil' THEN 'BRA' WHEN country='British Indian Ocean Territory
+    (Chagos Archipelago)' THEN 'IOT' WHEN country='British Virgin Islands' THEN 'VGB'
+    WHEN country='Brunei Darussalam' THEN 'BRN' WHEN country='Bulgaria' THEN 'BGR'
+    WHEN country='Burkina Faso' THEN 'BFA' WHEN country='Burundi' THEN 'BDI' WHEN
+    country='Cambodia' THEN 'KHM' WHEN country='Cameroon' THEN 'CMR' WHEN country='Canada'
+    THEN 'CAN' WHEN country='Cape Verde' THEN 'CPV' WHEN country='Cayman Islands'
+    THEN 'CYM' WHEN country='Central African Republic' THEN 'CAF' WHEN country='Chad'
+    THEN 'TCD' WHEN country='Chile' THEN 'CHL' WHEN country='China' THEN 'CHN' WHEN
+    country='Christmas Island' THEN 'CXR' WHEN country='Cocos (Keeling) Islands' THEN
+    'CCK' WHEN country='Colombia' THEN 'COL' WHEN country='Comoros' THEN 'COM' WHEN
+    country='Cook Islands' THEN 'COK' WHEN country='Costa Rica' THEN 'CRI' WHEN country='Cote
+    d''Ivoire' THEN 'CIV' WHEN country='Croatia' THEN 'HRV' WHEN country='Cuba' THEN
+    'CUB' WHEN country='Cyprus' THEN 'CYP' WHEN country='Czech Republic' THEN 'CZE'
+    WHEN country='Denmark' THEN 'DNK' WHEN country='Djibouti' THEN 'DJI' WHEN country='Dominica'
+    THEN 'DMA' WHEN country='Dominican Republic' THEN 'DOM' WHEN country='Ecuador'
+    THEN 'ECU' WHEN country='Egypt' THEN 'EGY' WHEN country='El Salvador' THEN 'SLV'
+    WHEN country='Equatorial Guinea' THEN 'GNQ' WHEN country='Eritrea' THEN 'ERI'
+    WHEN country='Estonia' THEN 'EST' WHEN country='Ethiopia' THEN 'ETH' WHEN country='Faroe
+    Islands' THEN 'FRO' WHEN country='Fiji' THEN 'FJI' WHEN country='Finland' THEN
+    'FIN' WHEN country='France' THEN 'FRA' WHEN country='French Guiana' THEN 'GUF'
+    WHEN country='French Polynesia' THEN 'PYF' WHEN country='Gabon' THEN 'GAB' WHEN
+    country='Gambia' THEN 'GMB' WHEN country='Georgia' THEN 'GEO' WHEN country='Germany'
+    THEN 'DEU' WHEN country='Ghana' THEN 'GHA' WHEN country='Gibraltar' THEN 'GIB'
+    WHEN country='Greece' THEN 'GRC' WHEN country='Greenland' THEN 'GRL' WHEN country='Grenada'
+    THEN 'GRD' WHEN country='Guadeloupe' THEN 'GLP' WHEN country='Guam' THEN 'GUM'
+    WHEN country='Guatemala' THEN 'GTM' WHEN country='Guernsey' THEN 'GGY' WHEN country='Guinea'
+    THEN 'GIN' WHEN country='Guinea-Bissau' THEN 'GNB' WHEN country='Guyana' THEN
+    'GUY' WHEN country='Haiti' THEN 'HTI' WHEN country='Heard Island and McDonald
+    Islands' THEN 'HMD' WHEN country='Holy See (Vatican City State)' THEN 'VAT' WHEN
+    country='Honduras' THEN 'HND' WHEN country='Hong Kong' THEN 'HKG' WHEN country='Hungary'
+    THEN 'HUN' WHEN country='Iceland' THEN 'ISL' WHEN country='India' THEN 'IND' WHEN
+    country='Indonesia' THEN 'IDN' WHEN country='Iran' THEN 'IRN' WHEN country='Iraq'
+    THEN 'IRQ' WHEN country='Ireland' THEN 'IRL' WHEN country='Isle of Man' THEN 'IMN'
+    WHEN country='Israel' THEN 'ISR' WHEN country='Italy' THEN 'ITA' WHEN country='Jamaica'
+    THEN 'JAM' WHEN country='Japan' THEN 'JPN' WHEN country='Jersey' THEN 'JEY' WHEN
+    country='Jordan' THEN 'JOR' WHEN country='Kazakhstan' THEN 'KAZ' WHEN country='Kenya'
+    THEN 'KEN' WHEN country='Kiribati' THEN 'KIR' WHEN country='Korea' THEN 'KOR'
+    WHEN country='Kuwait' THEN 'KWT' WHEN country='Kyrgyz Republic' THEN 'KGZ' WHEN
+    country='Lao People''s Democratic Republic' THEN 'LAO' WHEN country='Latvia' THEN
+    'LVA' WHEN country='Lebanon' THEN 'LBN' WHEN country='Lesotho' THEN 'LSO' WHEN
+    country='Liberia' THEN 'LBR' WHEN country='Libyan Arab Jamahiriya' THEN 'LBY'
+    WHEN country='Liechtenstein' THEN 'LIE' WHEN country='Lithuania' THEN 'LTU' WHEN
+    country='Luxembourg' THEN 'LUX' WHEN country='Madagascar' THEN 'MDG' WHEN country='Malawi'
+    THEN 'MWI' WHEN country='Malaysia' THEN 'MYS' WHEN country='Maldives' THEN 'MDV'
+    WHEN country='Mali' THEN 'MLI' WHEN country='Malta' THEN 'MLT' WHEN country='Marshall
+    Islands' THEN 'MHL' WHEN country='Martinique' THEN 'MTQ' WHEN country='Mauritania'
+    THEN 'MRT' WHEN country='Mauritius' THEN 'MUS' WHEN country='Mayotte' THEN 'MYT'
+    WHEN country='Mexico' THEN 'MEX' WHEN country='Micronesia' THEN 'FSM' WHEN country='Moldova'
+    THEN 'MDA' WHEN country='Monaco' THEN 'MCO' WHEN country='Mongolia' THEN 'MNG'
+    WHEN country='Montenegro' THEN 'MNE' WHEN country='Montserrat' THEN 'MSR' WHEN
+    country='Morocco' THEN 'MAR' WHEN country='Mozambique' THEN 'MOZ' WHEN country='Myanmar'
+    THEN 'MMR' WHEN country='Namibia' THEN 'NAM' WHEN country='Nauru' THEN 'NRU' WHEN
+    country='Nepal' THEN 'NPL' WHEN country='Netherlands' THEN 'NLD' WHEN country='New
+    Caledonia' THEN 'NCL' WHEN country='New Zealand' THEN 'NZL' WHEN country='Nicaragua'
+    THEN 'NIC' WHEN country='Niger' THEN 'NER' WHEN country='Nigeria' THEN 'NGA' WHEN
+    country='Niue' THEN 'NIU' WHEN country='Norfolk Island' THEN 'NFK' WHEN country='Northern
+    Mariana Islands' THEN 'MNP' WHEN country='North Macedonia' THEN 'MKD' WHEN country='Norway'
+    THEN 'NOR' WHEN country='Oman' THEN 'OMN' WHEN country='Pakistan' THEN 'PAK' WHEN
+    country='Palau' THEN 'PLW' WHEN country='Palestinian Territory' THEN 'PSE' WHEN
+    country='Panama' THEN 'PAN' WHEN country='Papua New Guinea' THEN 'PNG' WHEN country='Paraguay'
+    THEN 'PRY' WHEN country='Peru' THEN 'PER' WHEN country='Philippines' THEN 'PHL'
+    WHEN country='Pitcairn Islands' THEN 'PCN' WHEN country='Poland' THEN 'POL' WHEN
+    country='Portugal' THEN 'PRT' WHEN country='Puerto Rico' THEN 'PRI' WHEN country='Qatar'
+    THEN 'QAT' WHEN country='Reunion' THEN 'REU' WHEN country='Romania' THEN 'ROU'
+    WHEN country='Russian Federation' THEN 'RUS' WHEN country='Rwanda' THEN 'RWA'
+    WHEN country='Saint Barthelemy' THEN 'BLM' WHEN country='Saint Kitts and Nevis'
+    THEN 'KNA' WHEN country='Saint Lucia' THEN 'LCA' WHEN country='Saint Martin' THEN
+    'MAF' WHEN country='Saint Pierre and Miquelon' THEN 'SPM' WHEN country='Saint
+    Vincent and the Grenadines' THEN 'VCT' WHEN country='Samoa' THEN 'WSM' WHEN country='San
+    Marino' THEN 'SMR' WHEN country='Sao Tome and Principe' THEN 'STP' WHEN country='Saudi
+    Arabia' THEN 'SAU' WHEN country='Senegal' THEN 'SEN' WHEN country='Serbia' THEN
+    'SRB' WHEN country='Seychelles' THEN 'SYC' WHEN country='Sierra Leone' THEN 'SLE'
+    WHEN country='Singapore' THEN 'SGP' WHEN country='Slovakia (Slovak Republic)'
+    THEN 'SVK' WHEN country='Slovenia' THEN 'SVN' WHEN country='Solomon Islands' THEN
+    'SLB' WHEN country='Somalia' THEN 'SOM' WHEN country='South Africa' THEN 'ZAF'
+    WHEN country='Spain' THEN 'ESP' WHEN country='Sri Lanka' THEN 'LKA' WHEN country='Sudan'
+    THEN 'SDN' WHEN country='Suriname' THEN 'SUR' WHEN country='Svalbard & Jan Mayen
+    Islands' THEN 'SJM' WHEN country='Swaziland' THEN 'SWZ' WHEN country='Sweden'
+    THEN 'SWE' WHEN country='Switzerland' THEN 'CHE' WHEN country='Syrian Arab Republic'
+    THEN 'SYR' WHEN country='Taiwan' THEN 'TWN' WHEN country='Tajikistan' THEN 'TJK'
+    WHEN country='Tanzania' THEN 'TZA' WHEN country='Thailand' THEN 'THA' WHEN country='Timor-Leste'
+    THEN 'TLS' WHEN country='Togo' THEN 'TGO' WHEN country='Tokelau' THEN 'TKL' WHEN
+    country='Tonga' THEN 'TON' WHEN country='Trinidad and Tobago' THEN 'TTO' WHEN
+    country='Tunisia' THEN 'TUN' WHEN country='Turkey' THEN 'TUR' WHEN country='Turkmenistan'
+    THEN 'TKM' WHEN country='Turks and Caicos Islands' THEN 'TCA' WHEN country='Tuvalu'
+    THEN 'TUV' WHEN country='Uganda' THEN 'UGA' WHEN country='Ukraine' THEN 'UKR'
+    WHEN country='United Arab Emirates' THEN 'ARE' WHEN country='United Kingdom' THEN
+    'GBR' WHEN country='United States of America' THEN 'USA' WHEN country='United
+    States Virgin Islands' THEN 'VIR' WHEN country='Uruguay' THEN 'URY' WHEN country='Uzbekistan'
+    THEN 'UZB' WHEN country='Vanuatu' THEN 'VUT' WHEN country='Venezuela' THEN 'VEN'
+    WHEN country='Vietnam' THEN 'VNM' WHEN country='Wallis and Futuna' THEN 'WLF'
+    WHEN country='Western Sahara' THEN 'ESH' WHEN country='Yemen' THEN 'YEM' WHEN
+    country='Zambia' THEN 'ZMB' WHEN country='Zimbabwe' THEN 'ZWE' ELSE 'XXX' END
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: country
+  verbose_name: "\u0421\u0442\u0440\u0430\u043D\u0430 \u043F\u043E\u043A\u0443\u043F\
+    \u0430\u0442\u0435\u043B\u044F"
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: different_country_orders
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: purchase_amount
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: purchases
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: buyers
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMERIC
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: period
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+version: 1.0.0
+database_uuid: aac8d562-2af4-42bb-b1ec-003e529d92fb

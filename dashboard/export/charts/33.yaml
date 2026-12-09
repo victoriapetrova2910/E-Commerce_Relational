@@ -1,0 +1,105 @@
+slice_name: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\
+  \ \u043F\u043E \u043A\u0430\u0442\u0435\u0433\u043E\u0440\u0438\u044F\u043C \u0438\
+  \ \u043A\u0432\u0430\u0440\u0442\u0430\u043B\u0430\u043C"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_line
+params:
+  matrixify_enable: false
+  adhoc_filters: []
+  row_limit: 1000
+  color_scheme: supersetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  rich_tooltip: true
+  y_axis_format: SMART_NUMBER
+  x_axis_time_format: smart_date
+  x_axis_title_margin: 28
+  y_axis_title_margin: 38
+  y_axis_title_position: Left
+  minorSplitLine: false
+  truncateYAxis: false
+  truncateXAxis: true
+  logAxis: false
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  zoomable: false
+  extra_form_data: {}
+  time_range: No filter
+  time_grain_sqla: P3M
+  echart_options: '{}'
+  annotation_layers: []
+  dashboards:
+  - 1
+  x_axis: period_date
+  metrics:
+  - expressionType: SQL
+    sqlExpression: SUM(purchase_amount)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+    optionName: metric_3cdeff5bb283
+  groupby:
+  - category
+  seriesType: line
+  area: true
+  stack: stack
+  opacity: 0.65
+  markerEnabled: false
+  show_value: false
+  order_desc: false
+  y_axis_title: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\
+    \u043A"
+  x_axis_title: "\u041A\u0432\u0430\u0440\u0442\u0430\u043B"
+  sort_series_type: sum
+  sort_series_ascending: false
+  tooltipTimeFormat: '%Y Q%q'
+  datasource: 21__table
+  viz_type: echarts_timeseries_line
+  slice_id: 33
+query_context: "{\"datasource\": {\"id\": 21, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [{\"col\": \"period\", \"op\": \"IN\", \"val\": [\"\
+  \u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434\"]}], \"extras\":\
+  \ {\"time_grain_sqla\": \"P3M\", \"having\": \"\", \"where\": \"\"}, \"columns\"\
+  : [{\"timeGrain\": \"P3M\", \"columnType\": \"BASE_AXIS\", \"sqlExpression\": \"\
+  period_date\", \"label\": \"period_date\", \"expressionType\": \"SQL\", \"isColumnReference\"\
+  : true}, \"category\"], \"metrics\": [{\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"SUM(purchase_amount)\", \"column\": null, \"aggregate\": null, \"hasCustomLabel\"\
+  : true, \"label\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\
+  \u043E\u043A\", \"optionName\": \"metric_3cdeff5bb283\"}], \"row_limit\": 1000,\
+  \ \"orderby\": [[{\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(purchase_amount)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\", \"\
+  optionName\": \"metric_3cdeff5bb283\"}, true]], \"annotation_layers\": [], \"series_columns\"\
+  : [\"category\"], \"series_limit\": 0, \"post_processing\": [{\"operation\": \"\
+  pivot\", \"options\": {\"index\": [\"period_date\"], \"columns\": [\"category\"\
+  ], \"aggregates\": {\"\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\
+  \u043E\u043A\": {\"operator\": \"mean\"}}, \"drop_missing_columns\": true}}, {\"\
+  operation\": \"flatten\"}]}], \"form_data\": {\"matrixify_enable\": false, \"adhoc_filters\"\
+  : [], \"row_limit\": 1000, \"color_scheme\": \"supersetColors\", \"show_legend\"\
+  : true, \"legendType\": \"scroll\", \"legendOrientation\": \"bottom\", \"rich_tooltip\"\
+  : true, \"y_axis_format\": \"SMART_NUMBER\", \"x_axis_time_format\": \"smart_date\"\
+  , \"x_axis_title_margin\": 28, \"y_axis_title_margin\": 38, \"y_axis_title_position\"\
+  : \"Left\", \"minorSplitLine\": false, \"truncateYAxis\": false, \"truncateXAxis\"\
+  : true, \"logAxis\": false, \"xAxisLabelRotation\": 0, \"xAxisLabelInterval\": \"\
+  auto\", \"zoomable\": false, \"extra_form_data\": {}, \"time_range\": \"No filter\"\
+  , \"time_grain_sqla\": \"P3M\", \"echart_options\": \"{}\", \"annotation_layers\"\
+  : [], \"dashboards\": [1], \"x_axis\": \"period_date\", \"metrics\": [{\"expressionType\"\
+  : \"SQL\", \"sqlExpression\": \"SUM(purchase_amount)\", \"column\": null, \"aggregate\"\
+  : null, \"hasCustomLabel\": true, \"label\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\
+  \u043E\u043A\u0443\u043F\u043E\u043A\", \"optionName\": \"metric_3cdeff5bb283\"\
+  }], \"groupby\": [\"category\"], \"seriesType\": \"line\", \"area\": true, \"stack\"\
+  : \"stack\", \"opacity\": 0.65, \"markerEnabled\": false, \"show_value\": false,\
+  \ \"order_desc\": false, \"y_axis_title\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\
+  \u043E\u043A\u0443\u043F\u043E\u043A\", \"x_axis_title\": \"\u041A\u0432\u0430\u0440\
+  \u0442\u0430\u043B\", \"sort_series_type\": \"sum\", \"sort_series_ascending\":\
+  \ false, \"tooltipTimeFormat\": \"%Y Q%q\", \"datasource\": \"21__table\", \"viz_type\"\
+  : \"echarts_timeseries_line\", \"slice_id\": 33}, \"result_format\": \"json\", \"\
+  result_type\": \"full\"}"
+cache_timeout: 3600
+uuid: dd296f49-2173-40ba-9973-a91e63dc129a
+version: 1.0.0
+dataset_uuid: d5f3ebd8-e548-4e43-9ee1-cd98f6b678cb

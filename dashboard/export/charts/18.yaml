@@ -1,0 +1,89 @@
+slice_name: "\u041C\u0435\u0434\u0438\u0430\u043D\u043D\u0430\u044F \u0434\u0430\u0432\
+  \u043D\u043E\u0441\u0442\u044C \u043F\u043E\u043A\u0443\u043F\u043A\u0438, \u0434\
+  \u043D\u0435\u0439"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  matrixify_enable: false
+  adhoc_filters: []
+  row_limit: 1000
+  color_scheme: supersetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  rich_tooltip: true
+  y_axis_format: ',.0f'
+  x_axis_time_format: smart_date
+  x_axis_title_margin: 28
+  y_axis_title_margin: 38
+  y_axis_title_position: Left
+  minorSplitLine: false
+  truncateYAxis: false
+  truncateXAxis: true
+  logAxis: false
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  zoomable: false
+  extra_form_data: {}
+  time_range: No filter
+  time_grain_sqla: P1D
+  echart_options: '{}'
+  annotation_layers: []
+  dashboards:
+  - 1
+  metric:
+    expressionType: SQL
+    sqlExpression: MAX(median_recency)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u041C\u0435\u0434\u0438\u0430\u043D\u043D\u0430\u044F \u0434\u0430\u0432\
+      \u043D\u043E\u0441\u0442\u044C \u043F\u043E\u043A\u0443\u043F\u043A\u0438, \u0434\
+      \u043D\u0435\u0439"
+    optionName: metric_0b1f43ff13ab
+  header_font_size: 0.65
+  subtitle_font_size: 0.15
+  subheader: ''
+  show_metric_name: false
+  time_format: smart_date
+  conditional_formatting: []
+  datasource: 15__table
+  viz_type: big_number_total
+  slice_id: 18
+query_context: "{\"datasource\": {\"id\": 15, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [], \"extras\": {\"time_grain_sqla\": \"P1D\", \"\
+  having\": \"\", \"where\": \"\"}, \"columns\": [], \"metrics\": [{\"expressionType\"\
+  : \"SQL\", \"sqlExpression\": \"MAX(median_recency)\", \"column\": null, \"aggregate\"\
+  : null, \"hasCustomLabel\": true, \"label\": \"\u041C\u0435\u0434\u0438\u0430\u043D\
+  \u043D\u0430\u044F \u0434\u0430\u0432\u043D\u043E\u0441\u0442\u044C \u043F\u043E\
+  \u043A\u0443\u043F\u043A\u0438, \u0434\u043D\u0435\u0439\", \"optionName\": \"metric_0b1f43ff13ab\"\
+  }], \"row_limit\": 1000, \"orderby\": [[{\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"MAX(median_recency)\", \"column\": null, \"aggregate\": null, \"hasCustomLabel\"\
+  : true, \"label\": \"\u041C\u0435\u0434\u0438\u0430\u043D\u043D\u0430\u044F \u0434\
+  \u0430\u0432\u043D\u043E\u0441\u0442\u044C \u043F\u043E\u043A\u0443\u043F\u043A\u0438\
+  , \u0434\u043D\u0435\u0439\", \"optionName\": \"metric_0b1f43ff13ab\"}, false]],\
+  \ \"annotation_layers\": [], \"series_columns\": [], \"series_limit\": 0, \"post_processing\"\
+  : []}], \"form_data\": {\"matrixify_enable\": false, \"adhoc_filters\": [], \"row_limit\"\
+  : 1000, \"color_scheme\": \"supersetColors\", \"show_legend\": true, \"legendType\"\
+  : \"scroll\", \"legendOrientation\": \"bottom\", \"rich_tooltip\": true, \"y_axis_format\"\
+  : \",.0f\", \"x_axis_time_format\": \"smart_date\", \"x_axis_title_margin\": 28,\
+  \ \"y_axis_title_margin\": 38, \"y_axis_title_position\": \"Left\", \"minorSplitLine\"\
+  : false, \"truncateYAxis\": false, \"truncateXAxis\": true, \"logAxis\": false,\
+  \ \"xAxisLabelRotation\": 0, \"xAxisLabelInterval\": \"auto\", \"zoomable\": false,\
+  \ \"extra_form_data\": {}, \"time_range\": \"No filter\", \"time_grain_sqla\": \"\
+  P1D\", \"echart_options\": \"{}\", \"annotation_layers\": [], \"dashboards\": [1],\
+  \ \"metric\": {\"expressionType\": \"SQL\", \"sqlExpression\": \"MAX(median_recency)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u041C\u0435\u0434\u0438\u0430\u043D\u043D\u0430\u044F \u0434\u0430\u0432\u043D\u043E\
+  \u0441\u0442\u044C \u043F\u043E\u043A\u0443\u043F\u043A\u0438, \u0434\u043D\u0435\
+  \u0439\", \"optionName\": \"metric_0b1f43ff13ab\"}, \"header_font_size\": 0.65,\
+  \ \"subtitle_font_size\": 0.15, \"subheader\": \"\", \"show_metric_name\": false,\
+  \ \"time_format\": \"smart_date\", \"conditional_formatting\": [], \"datasource\"\
+  : \"15__table\", \"viz_type\": \"big_number_total\", \"slice_id\": 18}, \"result_format\"\
+  : \"json\", \"result_type\": \"full\"}"
+cache_timeout: 3600
+uuid: ebb1eeba-1227-4138-b209-73288ed1e2e9
+version: 1.0.0
+dataset_uuid: 002eedad-6500-43ec-8ec2-86481670b5a2

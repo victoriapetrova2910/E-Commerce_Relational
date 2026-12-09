@@ -1,0 +1,15 @@
+database_name: PostgreSQL
+sqlalchemy_uri: postgresql+psycopg2://superset_reader:CHANGE_ME@postgres:5432/ecommerce
+cache_timeout: null
+expose_in_sqllab: true
+allow_run_async: false
+allow_ctas: false
+allow_cvas: false
+allow_dml: false
+allow_file_upload: false
+extra: '{}'
+impersonate_user: false
+configuration_method: dynamic_form
+uuid: aac8d562-2af4-42bb-b1ec-003e529d92fb
+version: 1.0.0
+password: null

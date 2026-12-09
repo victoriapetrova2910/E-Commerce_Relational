@@ -1,0 +1,194 @@
+slice_name: "\u0422\u043E\u043F-10 \u043F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\
+  \u043B\u0435\u0439 \u043F\u043E \u043A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\
+  \u0432\u0443 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+description: "\u0417\u0430 \u0432\u0441\u044E \u0438\u0441\u0442\u043E\u0440\u0438\
+  \u044E \u0434\u043E 31.08.2025. \u0421\u043D\u0430\u0447\u0430\u043B\u0430 \u043A\
+  \u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\u043A\u0443\u043F\
+  \u043E\u043A \u043F\u043E \u0443\u0431\u044B\u0432\u0430\u043D\u0438\u044E, \u043F\
+  \u0440\u0438 \u0440\u0430\u0432\u0435\u043D\u0441\u0442\u0432\u0435 \u2014 \u0441\
+  \u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A, \u0437\u0430\
+  \u0442\u0435\u043C ID. \u0424\u0438\u043B\u044C\u0442\u0440 \u0433\u043E\u0434\u0430\
+  \ \u043D\u0435 \u043F\u0440\u0438\u043C\u0435\u043D\u044F\u0435\u0442\u0441\u044F\
+  ."
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 25__table
+  viz_type: table
+  slice_id: 45
+  cache_timeout: 3600
+  matrixify_enable: false
+  matrixify_mode_columns: disabled
+  matrixify_dimension_selection_mode_columns: members
+  matrixify_dimension_columns:
+    dimension: ''
+    values: []
+  matrixify_topn_value_columns: 10
+  matrixify_all_sort_by_columns: a_to_z
+  matrixify_topn_order_columns: true
+  matrixify_show_column_headers: true
+  matrixify_fit_columns_dynamically: true
+  matrixify_mode_rows: disabled
+  matrixify_dimension_selection_mode_rows: members
+  matrixify_dimension_rows:
+    dimension: ''
+    values: []
+  matrixify_topn_value_rows: 10
+  matrixify_all_sort_by_rows: a_to_z
+  matrixify_topn_order_rows: true
+  matrixify_show_row_labels: true
+  matrixify_row_height: 300
+  matrixify_charts_per_row: 3
+  matrixify_cell_title_template: ''
+  query_mode: aggregate
+  groupby:
+  - customer_id
+  temporal_columns_lookup: {}
+  metrics:
+  - expressionType: SQL
+    sqlExpression: MAX(purchase_orders)
+    hasCustomLabel: true
+    label: "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\
+      \u043A\u0443\u043F\u043E\u043A"
+    optionName: metric_770d0896843f
+    aggregate: null
+    column: null
+  - expressionType: SQL
+    sqlExpression: MAX(purchase_amount)
+    hasCustomLabel: true
+    label: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+    optionName: metric_1f8fb559430c
+    aggregate: null
+    column: null
+  - expressionType: SQL
+    sqlExpression: MAX(average_order_value)
+    hasCustomLabel: true
+    label: "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A"
+    optionName: metric_46a21f5549c8
+    aggregate: null
+    column: null
+  - expressionType: SQL
+    sqlExpression: MAX(TO_CHAR(last_purchase_date,'DD.MM.YYYY'))
+    hasCustomLabel: true
+    label: "\u0414\u0430\u0442\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\
+      \u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0438"
+    optionName: metric_6547157b7ce5
+    aggregate: null
+    column: null
+  all_columns: []
+  percent_metrics: []
+  adhoc_filters: []
+  timeseries_limit_metric:
+    expressionType: SQL
+    sqlExpression: MAX(purchase_orders)*1000000000+MAX(purchase_amount)
+    hasCustomLabel: true
+    label: "\u041F\u043E\u0440\u044F\u0434\u043E\u043A \u0440\u0435\u0439\u0442\u0438\
+      \u043D\u0433\u0430"
+    optionName: metric_b8643ec5346b
+    aggregate: null
+    column: null
+  order_by_cols: []
+  order_desc: true
+  server_pagination: false
+  server_page_length: 10
+  row_limit: 100
+  percent_metric_calculation: row_limit
+  show_totals: false
+  table_timestamp_format: smart_date
+  page_length: 10
+  include_search: false
+  allow_rearrange_columns: false
+  allow_render_html: true
+  column_config:
+    "\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\u043A\u0443\u043F\u043E\u043A":
+      d3NumberFormat: ',.0f'
+    "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A":
+      d3NumberFormat: ',.2f'
+    "\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A":
+      d3NumberFormat: ',.2f'
+  show_cell_bars: true
+  align_pn: false
+  color_pn: true
+  comparison_color_enabled: false
+  comparison_color_scheme: Green
+  conditional_formatting: []
+  comparison_type: values
+  extra_form_data: {}
+  dashboards:
+  - 1
+query_context: "{\"datasource\": {\"id\": 25, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [], \"extras\": {\"having\": \"\", \"where\": \"\"\
+  }, \"applied_time_extras\": {}, \"columns\": [\"customer_id\"], \"metrics\": [{\"\
+  expressionType\": \"SQL\", \"sqlExpression\": \"MAX(purchase_orders)\", \"hasCustomLabel\"\
+  : true, \"label\": \"\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E\
+  \ \u043F\u043E\u043A\u0443\u043F\u043E\u043A\", \"optionName\": \"metric_770d0896843f\"\
+  , \"aggregate\": null, \"column\": null}, {\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"MAX(purchase_amount)\", \"hasCustomLabel\": true, \"label\": \"\u0421\u0443\u043C\
+  \u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\", \"optionName\": \"metric_1f8fb559430c\"\
+  , \"aggregate\": null, \"column\": null}, {\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"MAX(average_order_value)\", \"hasCustomLabel\": true, \"label\": \"\u0421\u0440\
+  \u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A\", \"optionName\": \"metric_46a21f5549c8\"\
+  , \"aggregate\": null, \"column\": null}, {\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"MAX(TO_CHAR(last_purchase_date,'DD.MM.YYYY'))\", \"hasCustomLabel\": true, \"\
+  label\": \"\u0414\u0430\u0442\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0435\
+  \u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0438\", \"optionName\": \"metric_6547157b7ce5\"\
+  , \"aggregate\": null, \"column\": null}], \"orderby\": [[{\"expressionType\": \"\
+  SQL\", \"sqlExpression\": \"MAX(purchase_orders)*1000000000+MAX(purchase_amount)\"\
+  , \"hasCustomLabel\": true, \"label\": \"\u041F\u043E\u0440\u044F\u0434\u043E\u043A\
+  \ \u0440\u0435\u0439\u0442\u0438\u043D\u0433\u0430\", \"optionName\": \"metric_b8643ec5346b\"\
+  , \"aggregate\": null, \"column\": null}, false], [\"customer_id\", true]], \"annotation_layers\"\
+  : [], \"row_limit\": 100, \"series_limit\": 0, \"series_limit_metric\": {\"aggregate\"\
+  : null, \"column\": null, \"expressionType\": \"SQL\", \"hasCustomLabel\": true,\
+  \ \"label\": \"\u041F\u043E\u043A\u0443\u043F\u043A\u0438\", \"optionName\": \"\
+  metric_22f7112dd415\", \"sqlExpression\": \"SUM(purchases)\"}, \"group_others_when_limit_reached\"\
+  : false, \"order_desc\": true, \"url_params\": {}, \"custom_params\": {}, \"custom_form_data\"\
+  : {}, \"post_processing\": [], \"time_offsets\": [], \"series_columns\": [\"customer_id\"\
+  ]}], \"form_data\": {\"datasource\": \"25__table\", \"viz_type\": \"table\", \"\
+  slice_id\": 45, \"cache_timeout\": 3600, \"matrixify_enable\": false, \"matrixify_mode_columns\"\
+  : \"disabled\", \"matrixify_dimension_selection_mode_columns\": \"members\", \"\
+  matrixify_dimension_columns\": {\"dimension\": \"\", \"values\": []}, \"matrixify_topn_value_columns\"\
+  : 10, \"matrixify_all_sort_by_columns\": \"a_to_z\", \"matrixify_topn_order_columns\"\
+  : true, \"matrixify_show_column_headers\": true, \"matrixify_fit_columns_dynamically\"\
+  : true, \"matrixify_mode_rows\": \"disabled\", \"matrixify_dimension_selection_mode_rows\"\
+  : \"members\", \"matrixify_dimension_rows\": {\"dimension\": \"\", \"values\": []},\
+  \ \"matrixify_topn_value_rows\": 10, \"matrixify_all_sort_by_rows\": \"a_to_z\"\
+  , \"matrixify_topn_order_rows\": true, \"matrixify_show_row_labels\": true, \"matrixify_row_height\"\
+  : 300, \"matrixify_charts_per_row\": 3, \"matrixify_cell_title_template\": \"\"\
+  , \"query_mode\": \"aggregate\", \"groupby\": [\"customer_id\"], \"temporal_columns_lookup\"\
+  : {}, \"metrics\": [{\"expressionType\": \"SQL\", \"sqlExpression\": \"MAX(purchase_orders)\"\
+  , \"hasCustomLabel\": true, \"label\": \"\u041A\u043E\u043B\u0438\u0447\u0435\u0441\
+  \u0442\u0432\u043E \u043F\u043E\u043A\u0443\u043F\u043E\u043A\", \"optionName\"\
+  : \"metric_770d0896843f\", \"aggregate\": null, \"column\": null}, {\"expressionType\"\
+  : \"SQL\", \"sqlExpression\": \"MAX(purchase_amount)\", \"hasCustomLabel\": true,\
+  \ \"label\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\
+  \u043A\", \"optionName\": \"metric_1f8fb559430c\", \"aggregate\": null, \"column\"\
+  : null}, {\"expressionType\": \"SQL\", \"sqlExpression\": \"MAX(average_order_value)\"\
+  , \"hasCustomLabel\": true, \"label\": \"\u0421\u0440\u0435\u0434\u043D\u0438\u0439\
+  \ \u0447\u0435\u043A\", \"optionName\": \"metric_46a21f5549c8\", \"aggregate\":\
+  \ null, \"column\": null}, {\"expressionType\": \"SQL\", \"sqlExpression\": \"MAX(TO_CHAR(last_purchase_date,'DD.MM.YYYY'))\"\
+  , \"hasCustomLabel\": true, \"label\": \"\u0414\u0430\u0442\u0430 \u043F\u043E\u0441\
+  \u043B\u0435\u0434\u043D\u0435\u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0438\"\
+  , \"optionName\": \"metric_6547157b7ce5\", \"aggregate\": null, \"column\": null}],\
+  \ \"all_columns\": [], \"percent_metrics\": [], \"adhoc_filters\": [], \"timeseries_limit_metric\"\
+  : {\"expressionType\": \"SQL\", \"sqlExpression\": \"MAX(purchase_orders)*1000000000+MAX(purchase_amount)\"\
+  , \"hasCustomLabel\": true, \"label\": \"\u041F\u043E\u0440\u044F\u0434\u043E\u043A\
+  \ \u0440\u0435\u0439\u0442\u0438\u043D\u0433\u0430\", \"optionName\": \"metric_b8643ec5346b\"\
+  , \"aggregate\": null, \"column\": null}, \"order_by_cols\": [], \"order_desc\"\
+  : true, \"server_pagination\": false, \"server_page_length\": 10, \"row_limit\"\
+  : 100, \"percent_metric_calculation\": \"row_limit\", \"show_totals\": false, \"\
+  table_timestamp_format\": \"smart_date\", \"page_length\": 10, \"include_search\"\
+  : false, \"allow_rearrange_columns\": false, \"allow_render_html\": true, \"column_config\"\
+  : {\"\u041A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u043F\u043E\u043A\
+  \u0443\u043F\u043E\u043A\": {\"d3NumberFormat\": \",.0f\"}, \"\u0421\u0443\u043C\
+  \u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\": {\"d3NumberFormat\":\
+  \ \",.2f\"}, \"\u0421\u0440\u0435\u0434\u043D\u0438\u0439 \u0447\u0435\u043A\":\
+  \ {\"d3NumberFormat\": \",.2f\"}}, \"show_cell_bars\": true, \"align_pn\": false,\
+  \ \"color_pn\": true, \"comparison_color_enabled\": false, \"comparison_color_scheme\"\
+  : \"Green\", \"conditional_formatting\": [], \"comparison_type\": \"values\", \"\
+  extra_form_data\": {}, \"dashboards\": [1]}, \"result_format\": \"json\", \"result_type\"\
+  : \"full\"}"
+cache_timeout: null
+uuid: 93c8fbe8-59ea-4dd8-9a10-d58af53a41b8
+version: 1.0.0
+dataset_uuid: 7d120e9d-5a0a-4bb2-981e-67d16057cd49

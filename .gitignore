@@ -1,18 +1,26 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
-
-# Other files and folders
-.settings/
-
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
-
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Source dataset and derived large files
+archive/
+prepared/
+data/
+*.parquet
+*.csv.gz
+# Python and notebooks
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# Local BI state, logs and documents
+superset_home/
+*.db
+*.log
+*.docx
+*.pdf
+.DS_Store
+Thumbs.db

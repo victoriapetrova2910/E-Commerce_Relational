@@ -1,0 +1,11 @@
+﻿table,column,blank_count
+customers,name,0
+customers,email,0
+customers,gender,0
+customers,country,0
+orders,payment_method,0
+orders,shipping_country,0
+product_reviews,review_text,0
+products,product_name,0
+products,category,0
+products,brand,0

@@ -1,0 +1,6 @@
+﻿child_table,foreign_key,parent_table,checked_rows,missing_reference_count
+orders,customer_id,customers,8000000,0
+product_reviews,customer_id,customers,4000000,0
+order_items,product_id,products,20000000,0
+product_reviews,product_id,products,4000000,0
+order_items,order_id,orders,20000000,0

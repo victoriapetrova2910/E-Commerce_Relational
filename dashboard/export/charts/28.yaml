@@ -1,0 +1,87 @@
+slice_name: "\u0422\u043E\u0432\u0430\u0440\u043E\u0432 \u0432 \u043E\u0434\u043D\u043E\
+  \u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0435"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  matrixify_enable: false
+  adhoc_filters: []
+  row_limit: 1000
+  color_scheme: supersetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  rich_tooltip: true
+  y_axis_format: ',.2f'
+  x_axis_time_format: smart_date
+  x_axis_title_margin: 28
+  y_axis_title_margin: 38
+  y_axis_title_position: Left
+  minorSplitLine: false
+  truncateYAxis: false
+  truncateXAxis: true
+  logAxis: false
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  zoomable: false
+  extra_form_data: {}
+  time_range: No filter
+  time_grain_sqla: P1D
+  echart_options: '{}'
+  annotation_layers: []
+  dashboards:
+  - 1
+  metric:
+    expressionType: SQL
+    sqlExpression: MAX(units_per_purchase)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u0422\u043E\u0432\u0430\u0440\u043E\u0432 \u0432 \u043E\u0434\u043D\u043E\
+      \u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0435"
+    optionName: metric_722ff7521f0c
+  header_font_size: 0.65
+  subtitle_font_size: 0.15
+  subheader: ''
+  show_metric_name: false
+  time_format: smart_date
+  conditional_formatting: []
+  datasource: 20__table
+  viz_type: big_number_total
+  slice_id: 28
+query_context: "{\"datasource\": {\"id\": 20, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [{\"col\": \"period\", \"op\": \"IN\", \"val\": [\"\
+  \u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434\"]}], \"extras\":\
+  \ {\"time_grain_sqla\": \"P1D\", \"having\": \"\", \"where\": \"\"}, \"columns\"\
+  : [], \"metrics\": [{\"expressionType\": \"SQL\", \"sqlExpression\": \"MAX(units_per_purchase)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u0422\u043E\u0432\u0430\u0440\u043E\u0432 \u0432 \u043E\u0434\u043D\u043E\u0439\
+  \ \u043F\u043E\u043A\u0443\u043F\u043A\u0435\", \"optionName\": \"metric_722ff7521f0c\"\
+  }], \"row_limit\": 1000, \"orderby\": [[{\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"MAX(units_per_purchase)\", \"column\": null, \"aggregate\": null, \"hasCustomLabel\"\
+  : true, \"label\": \"\u0422\u043E\u0432\u0430\u0440\u043E\u0432 \u0432 \u043E\u0434\
+  \u043D\u043E\u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0435\", \"optionName\"\
+  : \"metric_722ff7521f0c\"}, false]], \"annotation_layers\": [], \"series_columns\"\
+  : [], \"series_limit\": 0, \"post_processing\": []}], \"form_data\": {\"matrixify_enable\"\
+  : false, \"adhoc_filters\": [], \"row_limit\": 1000, \"color_scheme\": \"supersetColors\"\
+  , \"show_legend\": true, \"legendType\": \"scroll\", \"legendOrientation\": \"bottom\"\
+  , \"rich_tooltip\": true, \"y_axis_format\": \",.2f\", \"x_axis_time_format\": \"\
+  smart_date\", \"x_axis_title_margin\": 28, \"y_axis_title_margin\": 38, \"y_axis_title_position\"\
+  : \"Left\", \"minorSplitLine\": false, \"truncateYAxis\": false, \"truncateXAxis\"\
+  : true, \"logAxis\": false, \"xAxisLabelRotation\": 0, \"xAxisLabelInterval\": \"\
+  auto\", \"zoomable\": false, \"extra_form_data\": {}, \"time_range\": \"No filter\"\
+  , \"time_grain_sqla\": \"P1D\", \"echart_options\": \"{}\", \"annotation_layers\"\
+  : [], \"dashboards\": [1], \"metric\": {\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"MAX(units_per_purchase)\", \"column\": null, \"aggregate\": null, \"hasCustomLabel\"\
+  : true, \"label\": \"\u0422\u043E\u0432\u0430\u0440\u043E\u0432 \u0432 \u043E\u0434\
+  \u043D\u043E\u0439 \u043F\u043E\u043A\u0443\u043F\u043A\u0435\", \"optionName\"\
+  : \"metric_722ff7521f0c\"}, \"header_font_size\": 0.65, \"subtitle_font_size\":\
+  \ 0.15, \"subheader\": \"\", \"show_metric_name\": false, \"time_format\": \"smart_date\"\
+  , \"conditional_formatting\": [], \"datasource\": \"20__table\", \"viz_type\": \"\
+  big_number_total\", \"slice_id\": 28}, \"result_format\": \"json\", \"result_type\"\
+  : \"full\"}"
+cache_timeout: 3600
+uuid: 8911416a-2467-4906-8512-6181f17e7363
+version: 1.0.0
+dataset_uuid: d0e7a7e8-0569-4944-a85b-f3e09f3d8af2

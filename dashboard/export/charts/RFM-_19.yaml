@@ -1,0 +1,98 @@
+slice_name: "\u0421\u043E\u0441\u0442\u0430\u0432 \u043F\u043E\u043A\u0443\u043F\u0430\
+  \u0442\u0435\u043B\u0435\u0439 \u043F\u043E RFM-\u0441\u0435\u0433\u043C\u0435\u043D\
+  \u0442\u0430\u043C"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: pie
+params:
+  matrixify_enable: false
+  adhoc_filters: []
+  row_limit: 100
+  color_scheme: supersetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  rich_tooltip: true
+  y_axis_format: SMART_NUMBER
+  x_axis_time_format: smart_date
+  x_axis_title_margin: 28
+  y_axis_title_margin: 38
+  y_axis_title_position: Left
+  minorSplitLine: false
+  truncateYAxis: false
+  truncateXAxis: true
+  logAxis: false
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  zoomable: false
+  extra_form_data: {}
+  time_range: No filter
+  time_grain_sqla: P1D
+  echart_options: '{}'
+  annotation_layers: []
+  dashboards:
+  - 1
+  datasource: 14__table
+  viz_type: pie
+  slice_id: 19
+  groupby:
+  - customer_segment
+  metric:
+    expressionType: SQL
+    sqlExpression: SUM(buyers)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438"
+    optionName: metric_3f1941efdf1e
+  sort_by_metric: true
+  show_labels_threshold: 3
+  threshold_for_other: 0
+  roseType: null
+  label_type: key_percent
+  number_format: SMART_NUMBER
+  date_format: smart_date
+  show_labels: true
+  labels_outside: true
+  label_line: true
+  show_total: false
+  outerRadius: 78
+  donut: true
+  innerRadius: 45
+query_context: "{\"datasource\": {\"id\": 14, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [], \"extras\": {\"time_grain_sqla\": \"P1D\", \"\
+  having\": \"\", \"where\": \"\"}, \"columns\": [\"customer_segment\"], \"metrics\"\
+  : [{\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(buyers)\", \"column\"\
+  : null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\u041F\u043E\
+  \u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438\", \"optionName\": \"metric_3f1941efdf1e\"\
+  }], \"row_limit\": 100, \"orderby\": [[{\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"SUM(buyers)\", \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true,\
+  \ \"label\": \"\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438\", \"\
+  optionName\": \"metric_3f1941efdf1e\"}, false]], \"annotation_layers\": [], \"series_columns\"\
+  : [\"customer_segment\"], \"series_limit\": 0, \"post_processing\": [{\"operation\"\
+  : \"contribution\", \"options\": {\"columns\": [\"\u041F\u043E\u043A\u0443\u043F\
+  \u0430\u0442\u0435\u043B\u0438\"], \"rename_columns\": [\"\u041F\u043E\u043A\u0443\
+  \u043F\u0430\u0442\u0435\u043B\u0438__contribution\"]}}]}], \"form_data\": {\"matrixify_enable\"\
+  : false, \"adhoc_filters\": [], \"row_limit\": 100, \"color_scheme\": \"supersetColors\"\
+  , \"show_legend\": true, \"legendType\": \"scroll\", \"legendOrientation\": \"bottom\"\
+  , \"rich_tooltip\": true, \"y_axis_format\": \"SMART_NUMBER\", \"x_axis_time_format\"\
+  : \"smart_date\", \"x_axis_title_margin\": 28, \"y_axis_title_margin\": 38, \"y_axis_title_position\"\
+  : \"Left\", \"minorSplitLine\": false, \"truncateYAxis\": false, \"truncateXAxis\"\
+  : true, \"logAxis\": false, \"xAxisLabelRotation\": 0, \"xAxisLabelInterval\": \"\
+  auto\", \"zoomable\": false, \"extra_form_data\": {}, \"time_range\": \"No filter\"\
+  , \"time_grain_sqla\": \"P1D\", \"echart_options\": \"{}\", \"annotation_layers\"\
+  : [], \"dashboards\": [1], \"datasource\": \"14__table\", \"viz_type\": \"pie\"\
+  , \"slice_id\": 19, \"groupby\": [\"customer_segment\"], \"metric\": {\"expressionType\"\
+  : \"SQL\", \"sqlExpression\": \"SUM(buyers)\", \"column\": null, \"aggregate\":\
+  \ null, \"hasCustomLabel\": true, \"label\": \"\u041F\u043E\u043A\u0443\u043F\u0430\
+  \u0442\u0435\u043B\u0438\", \"optionName\": \"metric_3f1941efdf1e\"}, \"sort_by_metric\"\
+  : true, \"show_labels_threshold\": 3, \"threshold_for_other\": 0, \"roseType\":\
+  \ null, \"label_type\": \"key_percent\", \"number_format\": \"SMART_NUMBER\", \"\
+  date_format\": \"smart_date\", \"show_labels\": true, \"labels_outside\": true,\
+  \ \"label_line\": true, \"show_total\": false, \"outerRadius\": 78, \"donut\": true,\
+  \ \"innerRadius\": 45}, \"result_format\": \"json\", \"result_type\": \"full\"}"
+cache_timeout: 3600
+uuid: 6d490b1d-a27e-44df-9f87-460078784f47
+version: 1.0.0
+dataset_uuid: 8efbbaf4-905e-4a87-b810-ca1a02427eb4

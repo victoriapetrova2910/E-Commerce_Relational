@@ -1,0 +1,102 @@
+slice_name: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\
+  \ \u043D\u0430 \u043A\u0430\u0440\u0442\u0435 \u0441\u0442\u0440\u0430\u043D \u043F\
+  \u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0435\u0439"
+description: ''
+certified_by: null
+certification_details: null
+viz_type: world_map
+params:
+  matrixify_enable: false
+  adhoc_filters: []
+  row_limit: 300
+  color_scheme: supersetColors
+  show_legend: true
+  legendType: scroll
+  legendOrientation: bottom
+  rich_tooltip: true
+  y_axis_format: SMART_NUMBER
+  x_axis_time_format: smart_date
+  x_axis_title_margin: 28
+  y_axis_title_margin: 38
+  y_axis_title_position: Left
+  minorSplitLine: false
+  truncateYAxis: false
+  truncateXAxis: true
+  logAxis: false
+  xAxisLabelRotation: 0
+  xAxisLabelInterval: auto
+  zoomable: false
+  extra_form_data: {}
+  time_range: No filter
+  time_grain_sqla: P1D
+  echart_options: '{}'
+  annotation_layers: []
+  dashboards:
+  - 1
+  entity: country_iso3
+  country_fieldtype: cca3
+  metric:
+    expressionType: SQL
+    sqlExpression: SUM(purchase_amount)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A"
+    optionName: metric_3cdeff5bb283
+  secondary_metric:
+    expressionType: SQL
+    sqlExpression: SUM(buyers)
+    column: null
+    aggregate: null
+    hasCustomLabel: true
+    label: "\u041F\u043E\u043A\u0443\u043F\u0430\u0442\u0435\u043B\u0438"
+    optionName: metric_3f1941efdf1e
+  groupby:
+  - country_iso3
+  show_bubbles: false
+  max_bubble_size: 20
+  linear_color_scheme: superset_seq_1
+  number_format: SMART_NUMBER
+  datasource: 22__table
+  viz_type: world_map
+  slice_id: 39
+query_context: "{\"datasource\": {\"id\": 22, \"type\": \"table\"}, \"force\": false,\
+  \ \"queries\": [{\"filters\": [{\"col\": \"period\", \"op\": \"IN\", \"val\": [\"\
+  \u0412\u0435\u0441\u044C \u043F\u0435\u0440\u0438\u043E\u0434\"]}], \"extras\":\
+  \ {\"time_grain_sqla\": \"P1D\", \"having\": \"\", \"where\": \"\"}, \"columns\"\
+  : [\"country_iso3\"], \"metrics\": [{\"expressionType\": \"SQL\", \"sqlExpression\"\
+  : \"SUM(purchase_amount)\", \"column\": null, \"aggregate\": null, \"hasCustomLabel\"\
+  : true, \"label\": \"\u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\
+  \u043E\u043A\", \"optionName\": \"metric_3cdeff5bb283\"}, {\"expressionType\": \"\
+  SQL\", \"sqlExpression\": \"SUM(buyers)\", \"column\": null, \"aggregate\": null,\
+  \ \"hasCustomLabel\": true, \"label\": \"\u041F\u043E\u043A\u0443\u043F\u0430\u0442\
+  \u0435\u043B\u0438\", \"optionName\": \"metric_3f1941efdf1e\"}], \"row_limit\":\
+  \ 300, \"orderby\": [[{\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(purchase_amount)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\", \"\
+  optionName\": \"metric_3cdeff5bb283\"}, false]], \"annotation_layers\": [], \"series_columns\"\
+  : [\"country_iso3\"], \"series_limit\": 0, \"post_processing\": []}], \"form_data\"\
+  : {\"matrixify_enable\": false, \"adhoc_filters\": [], \"row_limit\": 300, \"color_scheme\"\
+  : \"supersetColors\", \"show_legend\": true, \"legendType\": \"scroll\", \"legendOrientation\"\
+  : \"bottom\", \"rich_tooltip\": true, \"y_axis_format\": \"SMART_NUMBER\", \"x_axis_time_format\"\
+  : \"smart_date\", \"x_axis_title_margin\": 28, \"y_axis_title_margin\": 38, \"y_axis_title_position\"\
+  : \"Left\", \"minorSplitLine\": false, \"truncateYAxis\": false, \"truncateXAxis\"\
+  : true, \"logAxis\": false, \"xAxisLabelRotation\": 0, \"xAxisLabelInterval\": \"\
+  auto\", \"zoomable\": false, \"extra_form_data\": {}, \"time_range\": \"No filter\"\
+  , \"time_grain_sqla\": \"P1D\", \"echart_options\": \"{}\", \"annotation_layers\"\
+  : [], \"dashboards\": [1], \"entity\": \"country_iso3\", \"country_fieldtype\":\
+  \ \"cca3\", \"metric\": {\"expressionType\": \"SQL\", \"sqlExpression\": \"SUM(purchase_amount)\"\
+  , \"column\": null, \"aggregate\": null, \"hasCustomLabel\": true, \"label\": \"\
+  \u0421\u0443\u043C\u043C\u0430 \u043F\u043E\u043A\u0443\u043F\u043E\u043A\", \"\
+  optionName\": \"metric_3cdeff5bb283\"}, \"secondary_metric\": {\"expressionType\"\
+  : \"SQL\", \"sqlExpression\": \"SUM(buyers)\", \"column\": null, \"aggregate\":\
+  \ null, \"hasCustomLabel\": true, \"label\": \"\u041F\u043E\u043A\u0443\u043F\u0430\
+  \u0442\u0435\u043B\u0438\", \"optionName\": \"metric_3f1941efdf1e\"}, \"groupby\"\
+  : [\"country_iso3\"], \"show_bubbles\": false, \"max_bubble_size\": 20, \"linear_color_scheme\"\
+  : \"superset_seq_1\", \"number_format\": \"SMART_NUMBER\", \"datasource\": \"22__table\"\
+  , \"viz_type\": \"world_map\", \"slice_id\": 39}, \"result_format\": \"json\", \"\
+  result_type\": \"full\"}"
+cache_timeout: 3600
+uuid: 0a6a2db7-d8a4-41f6-9371-d1498df8dc03
+version: 1.0.0
+dataset_uuid: 5af7ae87-7b71-47b2-8186-725c05f4057b
